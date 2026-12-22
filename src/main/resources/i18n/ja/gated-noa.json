@@ -1,0 +1,16 @@
+{
+  "secret.noa.r_x_protocol": "NO.X. PROTOCOL",
+  "secret.noa.r_x_extension_installed": "NO.X. EXTENSION INSTALLED.",
+  "secret.noa.r_x_extension_uninstalled": "NO.X. EXTENSION UNINSTALLED.",
+  "secret.noa.warning_neural_link_rewritten": "WARNING: NEURAL LINK REWRITTEN.",
+  "secret.noa.eternal_devotion_locked": "ETERNAL DEVOTION LOCKED.",
+  "secret.noa.eternal_devotion_released": "ETERNAL DEVOTION RELEASED.",
+  "secret.noa.critical_system_override_noa": "CRITICAL_SYSTEM_OVERRIDE :: NOA",
+  "secret.noa.incoming_voice_sync": "INCOMING_VOICE_SYNC...",
+  "secret.noa.rx": "RX",
+  "secret.noa.title_long": "EXTENSION:NOA",
+  "secret.noa.title_short": "NO.X.",
+  "secret.noa.destiny": "サンプル文言",
+  "secret.noa.badge.noa": "NO.X. ACTIVE",
+  "secret.noa.busy": "サンプル文言"
+}

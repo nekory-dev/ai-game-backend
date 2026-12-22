@@ -1,0 +1,40 @@
+{
+  "orphanageLore": {
+    "title": "샘플 문구",
+    "content": "샘플 문구"
+  },
+  "famLore": {
+    "title": "샘플 문구",
+    "content": "샘플 문구"
+  },
+  "legacyLoreData": {
+    "worldInfo": {
+      "title": "샘플 문구",
+      "content": "샘플 문구"
+    },
+    "characters": [
+      {
+        "name": "Sample 1",
+        "status": "샘플 문구",
+        "age": "샘플 문구",
+        "gender": "샘플 문구",
+        "tier": "샘플 문구",
+        "isSpecial": true,
+        "background": "샘플 문구"
+      },
+      {
+        "name": "Sample 2",
+        "status": "샘플 문구",
+        "age": "샘플 문구",
+        "gender": "샘플 문구",
+        "tier": "샘플 문구",
+        "isSpecial": true,
+        "background": "샘플 문구"
+      }
+    ]
+  },
+  "cpSystemManualLore": {
+    "title": "샘플 문구",
+    "content": "샘플 문구"
+  }
+}

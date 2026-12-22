@@ -1,0 +1,6 @@
+
+15. **게이트 이벤트 후처리 (샘플)**:
+    - 서사에 `[ TARGET_DECEASED : ROWAN_LOVER ]` 로그가 포함되었다면, 반드시 대상의 `status`를 `"사망"`으로 업데이트하고, Rowan의 직업과 티어를 갱신하십시오.
+
+[ LEGACY_LEGENDS_SPECS ]
+${legacySpecs}

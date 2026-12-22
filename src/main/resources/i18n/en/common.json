@@ -1,0 +1,11 @@
+{
+  "common.requestFailed": "The request failed.",
+  "common.close": "[ CLOSE ]",
+  "common.cancel": "CANCEL",
+  "common.confirm": "CONFIRM",
+  "common.processing": "PROCESSING...",
+  "update.k001": "A new version has been deployed",
+  "update.k002": "Refresh",
+  "common.language_name": "English",
+  "common.language_label": "LANGUAGE"
+}

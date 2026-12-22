@@ -1,0 +1,7 @@
+{
+  "splash.hudLeft": "CORE_DB",
+  "splash.hudKestrel": "KESTREL : N0-A",
+  "splash.label": "Sample text",
+  "splash.hint": "TAP // TOUCH TO START",
+  "splash.hintClick": "CLICK // PRESS TO START"
+}

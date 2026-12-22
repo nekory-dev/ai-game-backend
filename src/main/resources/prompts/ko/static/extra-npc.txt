@@ -1,0 +1,4 @@
+- **${npc.name}**:
+  - **티어**: ${npc.tier}
+  - **직업**: ${npc.job}
+  - **핵심 정보**: ${npc.background}

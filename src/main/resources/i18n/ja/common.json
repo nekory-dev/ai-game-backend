@@ -1,0 +1,11 @@
+{
+  "common.requestFailed": "リクエストに失敗しました。",
+  "common.close": "[ CLOSE ]",
+  "common.cancel": "CANCEL",
+  "common.confirm": "CONFIRM",
+  "common.processing": "PROCESSING...",
+  "update.k001": "新しいバージョンが配信されました",
+  "update.k002": "再読み込み",
+  "common.language_name": "日本語",
+  "common.language_label": "言語 (LANGUAGE)"
+}

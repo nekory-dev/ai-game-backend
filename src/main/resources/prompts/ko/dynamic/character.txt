@@ -1,0 +1,11 @@
+### [ NPC ] : ${char.name} ###
+- ID: ${char.id}
+- Title: ${char.title}
+- Age / Gender: ${char.age} / ${char.gender}${char.ageNote}
+- Tier: ${char.tier}
+- Origin / Job: ${char.origin} / ${char.job}
+- Appearance: ${char.appearance}${char.look}
+- Gear: ${char.gear}
+- Personality: ${char.personality}
+- Background: ${char.background}
+- Relation logic: ${char.relation}${char.secret}

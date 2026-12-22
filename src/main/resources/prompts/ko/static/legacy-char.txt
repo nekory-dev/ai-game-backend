@@ -1,0 +1,4 @@
+- **${char.name}**:
+  - **신분**: ${char.status}
+  - **티어**: ${char.tier}
+  - **핵심 정보**: ${char.background}

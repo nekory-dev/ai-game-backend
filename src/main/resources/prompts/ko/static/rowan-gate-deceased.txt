@@ -1,0 +1,2 @@
+1.  **Rowan** - 게이트 규칙 (샘플):
+    - 이벤트 `[ TARGET_DECEASED : ROWAN_LOVER ]` 가 이미 발생했습니다. Rowan의 호감도 299 제한이 해제되었습니다.

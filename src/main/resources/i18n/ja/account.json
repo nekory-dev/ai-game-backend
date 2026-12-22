@@ -1,0 +1,20 @@
+{
+  "account.citizen": "CITIZEN",
+  "account.k001": "アカウント設定",
+  "account.k002": "プロフィールを読み込めませんでした。",
+  "account.k003": "保存しました。",
+  "account.k004": "保存できませんでした。",
+  "account.account": "ACCOUNT",
+  "account.k005": "[ CLOSE ]",
+  "account.k006": "ニックネーム",
+  "account.k007": "2〜16文字(文字、数字、スペース、_、-)。ニックネームは重複することがあるため、後ろの番号で区別します。ゲームやAIには使われません。",
+  "account.k008": "生年月日(任意)",
+  "account.k009": "本人確認に使う値ではなく、他の人には表示されません。",
+  "account.save": "SAVE",
+  "account.sys_msg": ":: SYS_MSG",
+  "account.dismiss": "DISMISS",
+  "account.theme": "タイトルテーマ",
+  "account.splash": "スタート画面",
+  "account.theme_default": "KESTREL",
+  "account.logout": "LOGOUT"
+}

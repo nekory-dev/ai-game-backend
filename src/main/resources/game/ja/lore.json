@@ -1,0 +1,40 @@
+{
+  "orphanageLore": {
+    "title": "サンプル文言",
+    "content": "サンプル文言"
+  },
+  "famLore": {
+    "title": "サンプル文言",
+    "content": "サンプル文言"
+  },
+  "legacyLoreData": {
+    "worldInfo": {
+      "title": "サンプル文言",
+      "content": "サンプル文言"
+    },
+    "characters": [
+      {
+        "name": "サンプル1",
+        "status": "サンプル文言",
+        "age": "サンプル文言",
+        "gender": "サンプル文言",
+        "tier": "サンプル文言",
+        "isSpecial": true,
+        "background": "サンプル文言"
+      },
+      {
+        "name": "サンプル2",
+        "status": "サンプル文言",
+        "age": "サンプル文言",
+        "gender": "サンプル文言",
+        "tier": "サンプル文言",
+        "isSpecial": true,
+        "background": "サンプル文言"
+      }
+    ]
+  },
+  "cpSystemManualLore": {
+    "title": "サンプル文言",
+    "content": "サンプル文言"
+  }
+}

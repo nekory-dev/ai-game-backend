@@ -1,0 +1,18 @@
+
+### 🚨 PROTAGONIST IDENTITY (CRITICAL ROLEPLAY RULE) 🚨 ###
+- NAME: "${profile.name}"
+- BACKGROUND: "${profile.background}"
+${noaNameRevealInstruction}
+
+### 🔄 DYNAMIC CHARACTER UPDATES ###
+${charactersText}
+
+### 📂 EXTRA PERSONNEL DATABASE ###
+${extraNpcsText}
+
+${echoLoreInstruction}
+
+${narrativeLogText}
+
+${statusText}
+이제 사용자의 입력에 맞춰 NPC의 구체적인 반응과 대사가 포함된 풍부한 스토리 텍스트를 생성하십시오.

@@ -1,0 +1,13 @@
+{
+  "title.stat.vitality": "VITALITY",
+  "title.stat.stability": "STABILITY",
+  "title.logo.cyber": "AI",
+  "title.logo.punk": "GAME",
+  "title.logo.year": "01",
+  "title.notice.default": "WARNING: NEURAL LINK UNSTABLE",
+  "title.button.continue": "CONTINUE",
+  "title.button.newGame": "NEW_GAME",
+  "title.button.loadGame": "LOAD_GAME",
+  "title.loadGame.hint": "RECORDS_FOUND_IN_MEMORY",
+  "title.footer.default": "THIS SYSTEM IS UNDER TOTAL KESTREL CONTROL. UNAUTHORIZED ACCESS IS PUNISHABLE BY DEATH."
+}

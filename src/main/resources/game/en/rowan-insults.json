@@ -1,0 +1,30 @@
+{
+  "registry": [
+    "Sample text",
+    "Sample text",
+    "Sample text",
+    "Sample text",
+    "Sample text",
+    "Sample text",
+    "Sample text",
+    "Sample text",
+    "Sample text",
+    "Sample text"
+  ],
+  "lore": [
+    "Sample text",
+    "Sample text",
+    "Sample text",
+    "Sample text",
+    "Sample text",
+    "Sample text",
+    "Sample text",
+    "Sample text",
+    "Sample text",
+    "Sample text"
+  ],
+  "specific": {
+    "Sample Rival A": "Sample text",
+    "Sample Rival B": "Sample text"
+  }
+}

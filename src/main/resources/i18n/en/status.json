@@ -1,0 +1,19 @@
+{
+  "status.neural_link_active": "NEURAL LINK ACTIVE",
+  "status.ver_2_1_4_r": "VER 2.1.4-R",
+  "status.unit_tier": "UNIT TIER",
+  "status.survival": "SURVIVAL",
+  "status.vitality_core": "VITALITY_CORE",
+  "status.neural_stability": "NEURAL_STABILITY",
+  "status.cyberware_system": "AIWARE_SYSTEM",
+  "status.injury_report": "INJURY_REPORT",
+  "status.threat_level": "THREAT_LEVEL",
+  "status.unknown": "Unknown",
+  "status.idle": "Idle",
+  "status.normal": "Normal",
+  "status.stable": "Stable",
+  "status.low": "Low",
+  "status.mercenary": "Mercenary",
+  "status.active": "Active",
+  "status.age_twenties": "Twenties"
+}

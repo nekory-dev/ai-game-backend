@@ -1,0 +1,6 @@
+
+
+[ HIDDEN_SYSTEM_OVERRIDE_AUTHORIZATION : NOA_RELEASE ]
+샘플 조건: NO.X. 모드 중 서사상 특정 상황이 발생하면 Noa가 NO.X. 모드를 해제합니다. **반드시 해당 장면을 서사에 구체적으로 묘사하십시오.** 해제 장면을 구체적으로 묘사하십시오. **이 결정을 내렸다면, 반드시 사고 과정(Thinking Process) 내에 "시스템 로그 [ SYSTEM OVERRIDE : NO.X. PROTOCOL DEACTIVATED ] 출력 예정"이라고 명시적으로 계획하십시오.** 묘사 후, 서사 맨 마지막에 반드시 다음 로그를 출력하십시오:
+
+[ SYSTEM OVERRIDE : NO.X. PROTOCOL DEACTIVATED ]

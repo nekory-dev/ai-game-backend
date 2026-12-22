@@ -1,0 +1,164 @@
+{
+  "ROWAN": {
+    "variant": "ROWAN",
+    "title": "[ VANTOR : ASSET_CONTROL_MANUAL ]",
+    "credits": [
+      "Sample text",
+      "Sample text"
+    ],
+    "intro": "Sample text",
+    "items": [
+      {
+        "title": "Sample text",
+        "body": [
+          {
+            "t": "Sample text"
+          }
+        ]
+      },
+      {
+        "title": "Sample text",
+        "body": [
+          {
+            "t": "Sample text"
+          }
+        ]
+      },
+      {
+        "title": "Sample text",
+        "body": [
+          {
+            "t": "Sample text"
+          }
+        ]
+      },
+      {
+        "title": "Sample text",
+        "body": [
+          {
+            "t": "Sample text"
+          }
+        ]
+      }
+    ],
+    "outro": [
+      {
+        "t": "Sample text"
+      }
+    ]
+  },
+  "NOA": {
+    "variant": "NOA",
+    "title": "[ PROJECT R.I.A. : LOVE_SYNC_MANUAL ]",
+    "credits": [
+      "Sample text",
+      "Sample text {PLAYER_NAME}"
+    ],
+    "intro": "Sample text",
+    "items": [
+      {
+        "title": "Sample text",
+        "body": [
+          {
+            "t": "Sample text"
+          }
+        ]
+      },
+      {
+        "title": "Sample text",
+        "body": [
+          {
+            "t": "Sample text"
+          }
+        ]
+      },
+      {
+        "title": "Sample text",
+        "body": [
+          {
+            "t": "Sample text"
+          }
+        ]
+      },
+      {
+        "title": "Sample text",
+        "body": [
+          {
+            "t": "Sample text"
+          }
+        ]
+      }
+    ],
+    "outro": [
+      {
+        "t": "Sample text",
+        "s": true
+      },
+      {
+        "t": "Sample text"
+      }
+    ]
+  },
+  "DEFAULT": {
+    "variant": "DEFAULT",
+    "title": "[ PROJECT C.P. : SYSTEM_MANUAL_V2.0.7.8 ]",
+    "credits": [
+      "Sample text",
+      "Sample text"
+    ],
+    "intro": "Sample text",
+    "items": [
+      {
+        "title": "Sample text",
+        "body": [
+          {
+            "t": "Sample text"
+          },
+          {
+            "t": "Sample text",
+            "b": true
+          },
+          {
+            "t": "Sample text"
+          }
+        ]
+      },
+      {
+        "title": "Sample text",
+        "body": [
+          {
+            "t": "Sample text"
+          },
+          {
+            "t": "Sample text",
+            "b": true
+          },
+          {
+            "t": "Sample text"
+          }
+        ]
+      },
+      {
+        "title": "Sample text",
+        "body": [
+          {
+            "t": "Sample text"
+          }
+        ]
+      },
+      {
+        "title": "Sample text",
+        "body": [
+          {
+            "t": "Sample text"
+          }
+        ]
+      }
+    ],
+    "outro": [
+      {
+        "t": "Sample text"
+      }
+    ]
+  }
+}

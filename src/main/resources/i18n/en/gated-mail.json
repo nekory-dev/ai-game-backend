@@ -1,0 +1,10 @@
+{
+  "secret.mail.chat_secret_link_rowan": "SECRET_LINK :: ROWAN",
+  "secret.mail.chat_incoming_encrypted_mail": "INCOMING_ENCRYPTED_MAIL",
+  "secret.mail.chat_encrypted": "ENCRYPTED",
+  "secret.mail.chat_k001": "Sample text",
+  "secret.mail.relation_secret_link_rowan": "SECRET_LINK :: ROWAN",
+  "secret.mail.relation_incoming_encrypted_mail": "INCOMING_ENCRYPTED_MAIL",
+  "secret.mail.relation_encrypted": "ENCRYPTED",
+  "secret.mail.relation_k001": "Sample text"
+}

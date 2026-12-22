@@ -1,0 +1,6 @@
+### [ NPC ] : ${char.name} ###
+- ID: ${char.id}
+- Title: ${char.title}
+- Tier: ${char.tier}
+- Job: ${char.job}
+- Relation logic: ${char.relation}

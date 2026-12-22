@@ -1,0 +1,20 @@
+
+[ KNOWN_CHARACTER_SPECS ]
+${charactersText}
+
+[ CURRENT_GAME_STATUS ]
+${statusJson}
+
+[ PLAYABLE_SUBJECT ]
+- NAME: "${profile.name}"
+- AGE: "${profile.age}"
+- GENDER: "${profile.gender}"
+
+[ USER_INPUT ]
+${userMessage}
+
+[ NARRATIVE_RESPONSE ]
+${narrative}
+
+${thinking}
+위 데이터를 바탕으로 갱신된 GameStatus JSON을 생성하십시오.

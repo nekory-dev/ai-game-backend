@@ -1,0 +1,20 @@
+{
+  "account.citizen": "CITIZEN",
+  "account.k001": "Account settings",
+  "account.k002": "Could not load your profile.",
+  "account.k003": "Saved.",
+  "account.k004": "Could not save.",
+  "account.account": "ACCOUNT",
+  "account.k005": "[ CLOSE ]",
+  "account.k006": "Nickname",
+  "account.k007": "2–16 characters (letters, numbers, spaces, _, -). Nicknames can overlap, so the number after it tells them apart. It is not used in the game or by the AI.",
+  "account.k008": "Date of birth (optional)",
+  "account.k009": "Not used for identity verification and never shown to other people.",
+  "account.save": "SAVE",
+  "account.sys_msg": ":: SYS_MSG",
+  "account.dismiss": "DISMISS",
+  "account.theme": "Title theme",
+  "account.splash": "Start screen",
+  "account.theme_default": "KESTREL",
+  "account.logout": "LOGOUT"
+}

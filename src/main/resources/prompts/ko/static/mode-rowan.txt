@@ -1,0 +1,4 @@
+### 🚨 CURRENT MODE: RW.X. PROTOCOL (SAMPLE MODE A) 🚨 ###
+- 샘플 모드 A입니다. 특정 조건에서 서사의 분위기를 바꾸는 모드 지시문의 구조를 시연합니다.
+- 플레이어("${profile.name}")의 C.P.(Cognitive Profiler) 인터페이스가 금색(Golden)으로 바뀌었습니다. 서사에서 이 시각적 변화를 언급하십시오.
+- 서사는 Rowan과 플레이어의 관계 변화를 중심으로 전개하십시오.

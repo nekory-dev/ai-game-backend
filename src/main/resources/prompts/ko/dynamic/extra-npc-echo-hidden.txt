@@ -1,0 +1,6 @@
+### [ EXTRA_NPC ] : ${npc.name} ###
+- Tier: ${npc.tier}
+- Job: 샘플 직업
+- Appearance: ${npc.appearance}
+- Cyberware: 없음
+- Background: 아직 공개되지 않은 인물의 요약입니다. (샘플)

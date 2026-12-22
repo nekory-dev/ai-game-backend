@@ -1,0 +1,3 @@
+    - **Noa**:
+      - `seenMilestones`에 `"NOA_NAME_REVEALED"`가 없다면 Noa의 호감도는 **149**를 초과할 수 없습니다.
+      - 이번 턴에 `[ IDENTITY_REVEALED : NOA_NAME ]` 로그가 발생했다면 호감도를 **150**으로 설정하십시오.

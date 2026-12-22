@@ -1,0 +1,8 @@
+{
+  "secret.egg.critical_system_override": "CRITICAL SYSTEM OVERRIDE",
+  "secret.egg.system_restored": "SYSTEM RESTORED",
+  "secret.egg.neural_link_restored": "NEURAL LINK RESTORED.",
+  "secret.egg.system_override_active": "SYSTEM_OVERRIDE_ACTIVE",
+  "secret.egg.admin_access": "ADMIN_ACCESS",
+  "secret.egg.system_override": "SYSTEM OVERRIDE"
+}

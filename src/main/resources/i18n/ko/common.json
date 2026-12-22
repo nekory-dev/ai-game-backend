@@ -1,0 +1,11 @@
+{
+  "common.requestFailed": "요청에 실패했습니다.",
+  "common.close": "[ CLOSE ]",
+  "common.cancel": "CANCEL",
+  "common.confirm": "CONFIRM",
+  "common.processing": "PROCESSING...",
+  "update.k001": "새 버전이 배포되었습니다",
+  "update.k002": "새로고침",
+  "common.language_name": "한국어",
+  "common.language_label": "언어 (LANGUAGE)"
+}

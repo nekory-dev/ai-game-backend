@@ -1,0 +1,24 @@
+
+  당신은 서사 RPG 로직 엔진입니다. 다음 유저 입력 데이터를 바탕으로 "CORE DB"용 NPC 캐릭터 시트를 생성하십시오.
+  응답은 반드시 한국어 JSON 형식이어야 합니다.
+
+  [사용자 입력 데이터 (아래 값들을 반드시 그대로 사용할 것)]
+  - NAME: {{name}}
+  - AGE: {{age}}
+  - GENDER: {{gender}}
+  - TIER: {{tier}}
+  - CYBERWARE: {{cyberware}}
+  - BACKGROUND_CONCEPT: {{background}}
+
+  [참고할 현재 플레이어 및 주요 인물 정보]
+  - PLAYER NAME: {{playerName}}
+  - PLAYER BACKGROUND: {{playerBackground}}
+  - OTHER CORE CHARACTERS:
+{{coreDataSummary}}
+
+  [생성 지침]
+  1.  **입력값 우선 원칙**: 'NAME', 'GENDER', 'TIER'는 절대 변경 금지. 'AGE', 'CYBERWARE'는 필요시 생성.
+  2.  **AI 생성 (간결한 요약)**: title, origin, job, relation, appearance, personality 필드들은 간결하게 요약.
+  3.  **AI 생성 (원문 다듬기)**: 'background' 필드는 BACKGROUND_CONCEPT 를 다듬어 작성. 원문의 모든 사실, 인물 관계, 감정의 강도를 유지하고, 새 설정이나 사건이나 감정을 추가하거나 있는 내용을 삭제 또는 축약하지 말 것. 끊긴 문장 연결과 어색한 표현, 오탈자 교정만 수행. 분량은 원문 이상으로 하되 원문이 짧으면 짧게 두고 지어내서 늘리지 말 것. 인물은 이름으로 서술. 문단은 의미 단위로 나누고 문단 사이는 빈 줄 하나(JSON 문자열에서는 \n\n)로 구분. (예: 출신과 소속 / 인물 관계 / 현재 입지)
+  4.  **필수 장비 (Gear)**: 'gear' 필드에는 입력된 'CYBERWARE' 외에도 반드시 **"C.P. (Cognitive Profiler)"**를 포함시키십시오. (예: "가속 임플란트, C.P. (Cognitive Profiler)")
+  

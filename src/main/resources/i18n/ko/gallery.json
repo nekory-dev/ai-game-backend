@@ -1,0 +1,23 @@
+{
+  "gallery.neural_gallery": "NEURAL GALLERY",
+  "gallery.root": "ROOT",
+  "gallery.no_data_found": "NO_DATA_FOUND",
+  "gallery.loading_data": "LOADING_DATA...",
+  "gallery.select_sub_category": "SELECT_SUB_CATEGORY",
+  "gallery.back_to_root": "BACK_TO_ROOT",
+  "gallery.data_grid": "// DATA_GRID",
+  "gallery.back_to_sub": "BACK_TO_SUB",
+  "gallery.data_locked": "DATA_LOCKED",
+  "gallery.k001": "ACCESS_DATA >",
+  "gallery.no_data_found_in_this": "NO_DATA_FOUND_IN_THIS_CATEGORY",
+  "gallery.back": "BACK",
+  "gallery.data_description": "DATA_DESCRIPTION",
+  "gallery.neural_comments": "NEURAL_COMMENTS",
+  "gallery.k002": "> FILE_PATH:",
+  "gallery.k003": "> TOP_CAT:",
+  "gallery.k004": "> SUB_CAT:",
+  "gallery.k005": "> ACCESS_STATUS: GRANTED",
+  "gallery.k006": "> AFFINITY:",
+  "gallery.n_a": "N/A",
+  "gallery.look": "외형 정보"
+}

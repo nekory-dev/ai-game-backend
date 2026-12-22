@@ -1,0 +1,15 @@
+{
+  "invite.tag": "✚ ACCESS CODE",
+  "invite.title": "Enter your invite code",
+  "invite.description.line1": "This service is available by invitation only.",
+  "invite.description.line2": "Enter the code you received from the administrator.",
+  "invite.submit": "ENTER",
+  "invite.requested": "Request sent. When the administrator approves it, an invite code will be emailed to the address above.",
+  "invite.placeholder.note": "Short note (optional)",
+  "invite.request.send": "Send a code request to the administrator",
+  "invite.ask.prompt": "No code? ",
+  "invite.ask.action": "Request one",
+  "invite.logout": "Log out",
+  "invite.placeholder.segment": "XXXX",
+  "invite.segment.label": "Invite code box {n}"
+}

@@ -1,0 +1,6 @@
+{{dynamicPrompt}}{{memoryInjection}}{{npcMemoryNotes}}{{rowanOverride}}{{noaOverride}}{{rowanDeactivation}}{{noaDeactivation}}
+
+[ USER_INPUT ]
+{{message}}
+
+**[ CRITICAL_REMINDER ]**: 반드시 사고 과정(Thinking Process)을 먼저 거친 후, 서사를 시작하십시오. **사고 과정에서 계획한 구체적인 대사와 연출을 본문(스토리)에 빠짐없이 소설처럼 상세히 묘사하십시오 (요약 금지).** 나중에 하나의 소설로 읽을 수 있도록, **반드시 본문의 첫 부분에 [ USER_INPUT ]의 내용(플레이어의 대사나 행동)을 소설적 문장으로 먼저 서술한 뒤**에 NPC의 반응을 이어가십시오. 서사의 마무리는 자연스러운 상황 묘사, NPC의 행동, 또는 플레이어의 행동 묘사 등으로 끝맺으십시오. **절대로 누군가의 대사(따옴표로 묶인 말)로 서사가 끝나서는 안 됩니다.** 플레이어가 혼자 있는 상황이라면 억지로 NPC를 등장시키거나 따라오게 하지 마십시오.

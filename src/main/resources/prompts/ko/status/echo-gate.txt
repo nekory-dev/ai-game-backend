@@ -1,0 +1,3 @@
+    - **Echo**:
+      - `seenMilestones`에 `"ECHO_REVEALED"`가 없다면 Echo의 호감도는 **799**를 초과할 수 없습니다.
+      - 이번 턴에 `[ LOG : ECHO_REVELATION ]` 로그가 발생했다면 호감도를 **1000**으로 설정하십시오.

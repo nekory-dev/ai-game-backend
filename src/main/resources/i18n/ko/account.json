@@ -1,0 +1,20 @@
+{
+  "account.citizen": "CITIZEN",
+  "account.k001": "계정 설정",
+  "account.k002": "프로필을 불러오지 못했습니다.",
+  "account.k003": "저장했습니다.",
+  "account.k004": "저장하지 못했습니다.",
+  "account.account": "ACCOUNT",
+  "account.k005": "[ CLOSE ]",
+  "account.k006": "닉네임",
+  "account.k007": "2~16자 (한글, 영문, 숫자, 공백, _, -). 닉네임은 겹칠 수 있어 뒤의 번호로 구분합니다. 게임과 AI 에는 쓰이지 않습니다.",
+  "account.k008": "생년월일 (선택)",
+  "account.k009": "본인 확인에 쓰이는 값이 아니며 다른 사람에게 보이지 않습니다.",
+  "account.save": "SAVE",
+  "account.sys_msg": ":: SYS_MSG",
+  "account.dismiss": "DISMISS",
+  "account.theme": "타이틀 테마",
+  "account.splash": "시작 화면",
+  "account.theme_default": "KESTREL",
+  "account.logout": "LOGOUT"
+}

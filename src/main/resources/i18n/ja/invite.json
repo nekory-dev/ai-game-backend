@@ -1,0 +1,15 @@
+{
+  "invite.tag": "✚ ACCESS CODE",
+  "invite.title": "招待コードを入力してください",
+  "invite.description.line1": "このサービスは、招待を受けた方のみご利用いただけます。",
+  "invite.description.line2": "管理者から受け取ったコードを入力してください。",
+  "invite.submit": "ENTER",
+  "invite.requested": "リクエストを送信しました。管理者が承認すると、上記のメールアドレスに招待コードが送られます。",
+  "invite.placeholder.note": "簡単なメモ(任意)",
+  "invite.request.send": "管理者にコードをリクエストする",
+  "invite.ask.prompt": "コードをお持ちでないですか? ",
+  "invite.ask.action": "リクエストする",
+  "invite.logout": "ログアウト",
+  "invite.placeholder.segment": "XXXX",
+  "invite.segment.label": "招待コード {n} 番目の欄"
+}

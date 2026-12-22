@@ -1,0 +1,15 @@
+{
+  "invite.tag": "✚ ACCESS CODE",
+  "invite.title": "초대 코드를 입력하세요",
+  "invite.description.line1": "이 서비스는 초대받은 분만 이용할 수 있습니다.",
+  "invite.description.line2": "관리자에게 받은 코드를 입력해 주세요.",
+  "invite.submit": "ENTER",
+  "invite.requested": "요청을 보냈습니다. 관리자가 승인하면 위 이메일로 초대 코드가 발송됩니다.",
+  "invite.placeholder.note": "간단한 메모 (선택)",
+  "invite.request.send": "관리자에게 코드 요청 보내기",
+  "invite.ask.prompt": "코드가 없으신가요? ",
+  "invite.ask.action": "요청하기",
+  "invite.logout": "로그아웃",
+  "invite.placeholder.segment": "XXXX",
+  "invite.segment.label": "초대 코드 {n}번째 칸"
+}

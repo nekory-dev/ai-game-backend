@@ -1,0 +1,9 @@
+{
+  "splash.variant.poster": "CORE_DB",
+  "splash.variant.indoor": "PERSONA",
+  "splash.variant.live2d": "N0-A",
+  "splash.poster.hudReveal": "CORE_DB & NOA",
+  "splash.indoor.tag.r1a": "PERSONA:N0-A",
+  "splash.indoor.tag.noa": "PERSONA : NOA",
+  "splash.indoor.sync": "SYNC"
+}

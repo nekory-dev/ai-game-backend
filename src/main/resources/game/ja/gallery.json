@@ -1,0 +1,592 @@
+{
+  "categories": {
+    "top": [
+      {
+        "id": "PERSON",
+        "title": "人物 (PERSONNEL)",
+        "icon": "👥",
+        "description": "サンプル文言"
+      },
+      {
+        "id": "PLACE",
+        "title": "場所 (LOCATIONS)",
+        "icon": "📍",
+        "description": "サンプル文言"
+      },
+      {
+        "id": "OBJECT",
+        "title": "物品 (OBJECTS)",
+        "icon": "💾",
+        "description": "サンプル文言"
+      }
+    ],
+    "sub": {
+      "PERSON": [
+        {
+          "id": "all",
+          "title": "すべて (ALL_DATA)",
+          "description": "サンプル文言"
+        },
+        {
+          "id": "vantor",
+          "title": "ミリテック (VANTOR)",
+          "description": "サンプル文言"
+        },
+        {
+          "id": "kestrel",
+          "title": "アラサカ (KESTREL)",
+          "description": "サンプル文言"
+        },
+        {
+          "id": "harbor",
+          "title": "ザ・ハーバー (THE HARBOR)",
+          "description": "サンプル文言"
+        },
+        {
+          "id": "fam",
+          "title": "ファミリー (アバンダンド)",
+          "description": "サンプル文言"
+        }
+      ],
+      "PLACE": [
+        {
+          "id": "all",
+          "title": "すべて (ALL_DATA)",
+          "description": "サンプル文言"
+        },
+        {
+          "id": "districts",
+          "title": "区域 (DISTRICTS)",
+          "description": "サンプル文言"
+        },
+        {
+          "id": "facilities",
+          "title": "施設 (FACILITIES)",
+          "description": "サンプル文言"
+        }
+      ],
+      "OBJECT": [
+        {
+          "id": "all",
+          "title": "すべて (ALL_DATA)",
+          "description": "サンプル文言"
+        },
+        {
+          "id": "cyberware",
+          "title": "サイバーウェア (AIWARE)",
+          "description": "サンプル文言"
+        },
+        {
+          "id": "intel",
+          "title": "機密データ (INTEL)",
+          "description": "サンプル文言"
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "noa-portrait",
+      "title": "ノア (Noa)",
+      "description": "サンプル文言",
+      "imagePath": "",
+      "images": [
+        {
+          "id": "1",
+          "file": "noa.jpg",
+          "thumb": "thumb/noa-thumb.jpg",
+          "unlock": "always"
+        },
+        {
+          "id": "2",
+          "file": "noa-kestrel.jpg",
+          "thumb": "thumb/noa-kestrel-thumb.jpg",
+          "unlock": "affinity:noa:1000"
+        }
+      ],
+      "thumb": "thumb/noa-thumb.jpg",
+      "characterId": "noa",
+      "categories": [
+        "kestrel"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "Rowan",
+          "color": "text-pink-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Alex",
+          "color": "text-cyan-500",
+          "variants": [
+            "...",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rowan-portrait",
+      "title": "ローワン (Rowan)",
+      "description": "サンプル文言",
+      "imagePath": "",
+      "images": [
+        {
+          "id": "1",
+          "path": "/rowan-secretary.jpg",
+          "thumb": "/thumb/rowan-secretary-thumb.jpg",
+          "unlock": "always"
+        },
+        {
+          "id": "2",
+          "file": "rowan-director.jpg",
+          "thumb": "thumb/rowan-director-thumb.jpg",
+          "unlock": "milestone:ROWAN_TRAGEDY_300"
+        }
+      ],
+      "characterId": "rowan",
+      "categories": [
+        "vantor",
+        "harbor",
+        "fam"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "N0-A",
+          "color": "text-white",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Alex",
+          "color": "text-cyan-500",
+          "variants": [
+            "...",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Wren",
+          "color": "text-green-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Victor",
+          "color": "text-red-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Jules",
+          "color": "text-yellow-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dana-portrait",
+      "title": "ダナ (Dana)",
+      "description": "サンプル文言",
+      "imagePath": "/dana.jpg",
+      "thumb": "/thumb/dana-thumb.jpg",
+      "characterId": "dana",
+      "categories": [
+        "kestrel"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "N0-A",
+          "color": "text-white",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "echo-portrait",
+      "title": "エコー (Echo)",
+      "description": "サンプル文言",
+      "imagePath": "",
+      "images": [
+        {
+          "id": "1",
+          "file": "echo-human.jpg",
+          "thumb": "thumb/echo-human-thumb.jpg",
+          "unlock": "always"
+        },
+        {
+          "id": "2",
+          "file": "echo-cyberization.jpg",
+          "thumb": "thumb/echo-cyberization-thumb.jpg",
+          "unlock": "milestone:ECHO_ENCOUNTERED"
+        }
+      ],
+      "characterId": "echo",
+      "categories": [
+        "harbor",
+        "vantor"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "Alex",
+          "color": "text-cyan-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Rowan",
+          "color": "text-pink-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Wren",
+          "color": "text-green-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Jules",
+          "color": "text-yellow-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quill-portrait",
+      "title": "クイル (Quill)",
+      "description": "サンプル文言",
+      "imagePath": "",
+      "images": [
+        {
+          "id": "1",
+          "file": "quill.jpg",
+          "thumb": "thumb/quill-thumb.jpg",
+          "unlock": "milestone:QUILL_ENCOUNTERED"
+        }
+      ],
+      "characterId": "quill",
+      "categories": [
+        "kestrel"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "N0-A",
+          "color": "text-white",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Dana",
+          "color": "text-purple-400",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Quill",
+          "color": "text-red-300",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alex-portrait",
+      "title": "アレックス (Alex)",
+      "description": "サンプル文言",
+      "imagePath": "/alex.jpg",
+      "thumb": "/thumb/alex-thumb.jpg",
+      "characterId": "alex",
+      "categories": [
+        "vantor",
+        "harbor",
+        "fam"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "Rowan",
+          "color": "text-pink-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "N0-A",
+          "color": "text-white",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Wren",
+          "color": "text-green-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Jules",
+          "color": "text-yellow-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wren-portrait",
+      "title": "レン (Wren)",
+      "description": "サンプル文言",
+      "imagePath": "/wren.jpg",
+      "thumb": "/thumb/wren-thumb.jpg",
+      "characterId": "wren",
+      "categories": [
+        "vantor",
+        "harbor",
+        "fam"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "Alex",
+          "color": "text-cyan-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Rowan",
+          "color": "text-pink-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Jules",
+          "color": "text-yellow-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jules-portrait",
+      "title": "ジュールズ (Jules)",
+      "description": "サンプル文言",
+      "imagePath": "/jules.jpg",
+      "thumb": "/thumb/jules-thumb.jpg",
+      "characterId": "jules",
+      "categories": [
+        "harbor",
+        "fam"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "Alex",
+          "color": "text-cyan-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Rowan",
+          "color": "text-pink-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Wren",
+          "color": "text-green-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "victor-portrait",
+      "title": "ヴィクター (Victor)",
+      "description": "サンプル文言",
+      "imagePath": "/victor.jpg",
+      "thumb": "/thumb/victor-thumb.jpg",
+      "characterId": "rowan_lover",
+      "categories": [
+        "vantor",
+        "harbor"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "Rowan",
+          "color": "text-pink-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        },
+        {
+          "author": "Alex",
+          "color": "text-cyan-500",
+          "variants": [
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言",
+            "サンプル文言"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "place-harbor",
+      "title": "ザ・ハーバー (The Harbor)",
+      "description": "サンプル文言",
+      "imagePath": "https://picsum.photos/seed/slum/1200/800",
+      "categories": [
+        "facilities"
+      ],
+      "topCategory": "PLACE"
+    },
+    {
+      "id": "obj-sandy",
+      "title": "軍用加速インプラント",
+      "description": "サンプル文言",
+      "imagePath": "https://picsum.photos/seed/cyber/1200/800",
+      "categories": [
+        "cyberware"
+      ],
+      "topCategory": "OBJECT"
+    }
+  ],
+  "rules": {
+    "victorDeceasedDescription": "サンプル文言",
+    "rowanDescriptionDirector": "サンプル文言",
+    "echoDescriptionRevealed": "サンプル文言",
+    "echoDescriptionEncountered": "サンプル文言",
+    "echoDescriptionHidden": "サンプル文言",
+    "echoHesitation": "サンプル文言",
+    "victorDeceasedJob": "サンプル文言"
+  }
+}

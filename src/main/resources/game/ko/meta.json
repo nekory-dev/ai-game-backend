@@ -1,0 +1,22 @@
+{
+  "narrativeModel": "gemini-3.8-flash",
+  "statusModel": "gemini-3.5-flash-lite",
+  "neuralLinkStatusHeader": "[ ⚠️ NEURAL LINK STATUS ]",
+  "rowanPromotedBackground": "샘플 문구 {PLAYER_NAME} {PLAYER_NAME} {PLAYER_NAME} {PLAYER_NAME} {PLAYER_NAME}",
+  "rowanPromotedRelation": "샘플 문구 {PLAYER_NAME}",
+  "promptTexts": {
+    "memoryRecoveryHeader": "[ 신경망 복구 데이터 (장기 기억) ]",
+    "echoErasedRecord": "샘플 문구",
+    "noRelations": "없음"
+  },
+  "nameToIdMap": {
+    "Alex": "alex",
+    "Rowan": "rowan",
+    "Noa": "noa",
+    "Jules": "jules",
+    "Wren": "wren",
+    "Victor": "victor",
+    "Dana": "dana",
+    "Echo": "echo"
+  }
+}

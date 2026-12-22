@@ -1,0 +1,3 @@
+    - **Rowan**:
+      - `seenMilestones`에 `"ROWAN_LOVER_DECEASED"`가 없다면 Rowan의 호감도는 **299**를 초과할 수 없습니다.
+      - 이번 턴에 `[ TARGET_DECEASED : ROWAN_LOVER ]` 로그가 발생했다면 호감도를 **300**으로 설정하고 직업과 티어를 갱신하십시오.

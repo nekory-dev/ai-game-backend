@@ -1,0 +1,29 @@
+{
+  "narrativeModel": "gemini-3.8-flash",
+  "statusModel": "gemini-3.5-flash-lite",
+  "neuralLinkStatusHeader": "[ ⚠️ NEURAL LINK STATUS ]",
+  "rowanPromotedBackground": "サンプル文言 {PLAYER_NAME} {PLAYER_NAME} {PLAYER_NAME} {PLAYER_NAME} {PLAYER_NAME}",
+  "rowanPromotedRelation": "サンプル文言 {PLAYER_NAME}",
+  "lookLabels": {
+    "키": "サンプル文言",
+    "몸무게": "サンプル文言",
+    "머리색": "サンプル文言",
+    "눈색": "サンプル文言",
+    "기타": "サンプル文言"
+  },
+  "promptTexts": {
+    "memoryRecoveryHeader": "[ 神経網復旧データ (長期記憶) ]",
+    "echoErasedRecord": "サンプル文言",
+    "noRelations": "なし"
+  },
+  "nameToIdMap": {
+    "アレックス": "alex",
+    "ローワン": "rowan",
+    "ノア": "noa",
+    "ジュールズ": "jules",
+    "レン": "wren",
+    "ヴィクター": "victor",
+    "ダナ": "dana",
+    "エコー": "echo"
+  }
+}

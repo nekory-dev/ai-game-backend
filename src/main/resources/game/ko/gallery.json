@@ -1,0 +1,592 @@
+{
+  "categories": {
+    "top": [
+      {
+        "id": "PERSON",
+        "title": "인물 (PERSONNEL)",
+        "icon": "👥",
+        "description": "샘플 문구"
+      },
+      {
+        "id": "PLACE",
+        "title": "장소 (LOCATIONS)",
+        "icon": "📍",
+        "description": "샘플 문구"
+      },
+      {
+        "id": "OBJECT",
+        "title": "물건 (OBJECTS)",
+        "icon": "💾",
+        "description": "샘플 문구"
+      }
+    ],
+    "sub": {
+      "PERSON": [
+        {
+          "id": "all",
+          "title": "전체 (ALL_DATA)",
+          "description": "샘플 문구"
+        },
+        {
+          "id": "vantor",
+          "title": "반토르 (VANTOR)",
+          "description": "샘플 문구"
+        },
+        {
+          "id": "kestrel",
+          "title": "케스트럴 (KESTREL)",
+          "description": "샘플 문구"
+        },
+        {
+          "id": "harbor",
+          "title": "더 하버 (THE HARBOR)",
+          "description": "샘플 문구"
+        },
+        {
+          "id": "fam",
+          "title": "팸 (어번던드)",
+          "description": "샘플 문구"
+        }
+      ],
+      "PLACE": [
+        {
+          "id": "all",
+          "title": "전체 (ALL_DATA)",
+          "description": "샘플 문구"
+        },
+        {
+          "id": "districts",
+          "title": "구역 (DISTRICTS)",
+          "description": "샘플 문구"
+        },
+        {
+          "id": "facilities",
+          "title": "시설 (FACILITIES)",
+          "description": "샘플 문구"
+        }
+      ],
+      "OBJECT": [
+        {
+          "id": "all",
+          "title": "전체 (ALL_DATA)",
+          "description": "샘플 문구"
+        },
+        {
+          "id": "cyberware",
+          "title": "사이버웨어 (AIWARE)",
+          "description": "샘플 문구"
+        },
+        {
+          "id": "intel",
+          "title": "기밀 데이터 (INTEL)",
+          "description": "샘플 문구"
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "noa-portrait",
+      "title": "Noa",
+      "description": "샘플 문구",
+      "imagePath": "",
+      "images": [
+        {
+          "id": "1",
+          "file": "noa.jpg",
+          "thumb": "thumb/noa-thumb.jpg",
+          "unlock": "always"
+        },
+        {
+          "id": "2",
+          "file": "noa-kestrel.jpg",
+          "thumb": "thumb/noa-kestrel-thumb.jpg",
+          "unlock": "affinity:noa:1000"
+        }
+      ],
+      "thumb": "thumb/noa-thumb.jpg",
+      "characterId": "noa",
+      "categories": [
+        "kestrel"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "Rowan",
+          "color": "text-pink-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Alex",
+          "color": "text-cyan-500",
+          "variants": [
+            "...",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rowan-portrait",
+      "title": "Rowan",
+      "description": "샘플 문구",
+      "imagePath": "",
+      "images": [
+        {
+          "id": "1",
+          "path": "/rowan-secretary.jpg",
+          "thumb": "/thumb/rowan-secretary-thumb.jpg",
+          "unlock": "always"
+        },
+        {
+          "id": "2",
+          "file": "rowan-director.jpg",
+          "thumb": "thumb/rowan-director-thumb.jpg",
+          "unlock": "milestone:ROWAN_TRAGEDY_300"
+        }
+      ],
+      "characterId": "rowan",
+      "categories": [
+        "vantor",
+        "harbor",
+        "fam"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "N0-A",
+          "color": "text-white",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Alex",
+          "color": "text-cyan-500",
+          "variants": [
+            "...",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Wren",
+          "color": "text-green-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Victor",
+          "color": "text-red-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Jules",
+          "color": "text-yellow-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dana-portrait",
+      "title": "Dana",
+      "description": "샘플 문구",
+      "imagePath": "/dana.jpg",
+      "thumb": "/thumb/dana-thumb.jpg",
+      "characterId": "dana",
+      "categories": [
+        "kestrel"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "N0-A",
+          "color": "text-white",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "echo-portrait",
+      "title": "Echo",
+      "description": "샘플 문구",
+      "imagePath": "",
+      "images": [
+        {
+          "id": "1",
+          "file": "echo-human.jpg",
+          "thumb": "thumb/echo-human-thumb.jpg",
+          "unlock": "always"
+        },
+        {
+          "id": "2",
+          "file": "echo-cyberization.jpg",
+          "thumb": "thumb/echo-cyberization-thumb.jpg",
+          "unlock": "milestone:ECHO_ENCOUNTERED"
+        }
+      ],
+      "characterId": "echo",
+      "categories": [
+        "harbor",
+        "vantor"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "Alex",
+          "color": "text-cyan-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Rowan",
+          "color": "text-pink-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Wren",
+          "color": "text-green-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Jules",
+          "color": "text-yellow-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quill-portrait",
+      "title": "Quill",
+      "description": "샘플 문구",
+      "imagePath": "",
+      "images": [
+        {
+          "id": "1",
+          "file": "quill.jpg",
+          "thumb": "thumb/quill-thumb.jpg",
+          "unlock": "milestone:QUILL_ENCOUNTERED"
+        }
+      ],
+      "characterId": "quill",
+      "categories": [
+        "kestrel"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "N0-A",
+          "color": "text-white",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Dana",
+          "color": "text-purple-400",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Quill",
+          "color": "text-red-300",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alex-portrait",
+      "title": "Alex",
+      "description": "샘플 문구",
+      "imagePath": "/alex.jpg",
+      "thumb": "/thumb/alex-thumb.jpg",
+      "characterId": "alex",
+      "categories": [
+        "vantor",
+        "harbor",
+        "fam"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "Rowan",
+          "color": "text-pink-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "N0-A",
+          "color": "text-white",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Wren",
+          "color": "text-green-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Jules",
+          "color": "text-yellow-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wren-portrait",
+      "title": "Wren",
+      "description": "샘플 문구",
+      "imagePath": "/wren.jpg",
+      "thumb": "/thumb/wren-thumb.jpg",
+      "characterId": "wren",
+      "categories": [
+        "vantor",
+        "harbor",
+        "fam"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "Alex",
+          "color": "text-cyan-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Rowan",
+          "color": "text-pink-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Jules",
+          "color": "text-yellow-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jules-portrait",
+      "title": "Jules",
+      "description": "샘플 문구",
+      "imagePath": "/jules.jpg",
+      "thumb": "/thumb/jules-thumb.jpg",
+      "characterId": "jules",
+      "categories": [
+        "harbor",
+        "fam"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "Alex",
+          "color": "text-cyan-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Rowan",
+          "color": "text-pink-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Wren",
+          "color": "text-green-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "victor-portrait",
+      "title": "Victor",
+      "description": "샘플 문구",
+      "imagePath": "/victor.jpg",
+      "thumb": "/thumb/victor-thumb.jpg",
+      "characterId": "rowan_lover",
+      "categories": [
+        "vantor",
+        "harbor"
+      ],
+      "topCategory": "PERSON",
+      "commentPools": [
+        {
+          "author": "Rowan",
+          "color": "text-pink-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        },
+        {
+          "author": "Alex",
+          "color": "text-cyan-500",
+          "variants": [
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구",
+            "샘플 문구"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "place-harbor",
+      "title": "더 하버 (The Harbor)",
+      "description": "샘플 문구",
+      "imagePath": "https://picsum.photos/seed/slum/1200/800",
+      "categories": [
+        "facilities"
+      ],
+      "topCategory": "PLACE"
+    },
+    {
+      "id": "obj-sandy",
+      "title": "군용 가속 임플란트",
+      "description": "샘플 문구",
+      "imagePath": "https://picsum.photos/seed/cyber/1200/800",
+      "categories": [
+        "cyberware"
+      ],
+      "topCategory": "OBJECT"
+    }
+  ],
+  "rules": {
+    "victorDeceasedDescription": "샘플 문구",
+    "rowanDescriptionDirector": "샘플 문구",
+    "echoDescriptionRevealed": "샘플 문구",
+    "echoDescriptionEncountered": "샘플 문구",
+    "echoDescriptionHidden": "샘플 문구",
+    "echoHesitation": "샘플 문구",
+    "victorDeceasedJob": "샘플 문구"
+  }
+}

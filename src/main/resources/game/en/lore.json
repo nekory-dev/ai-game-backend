@@ -1,0 +1,40 @@
+{
+  "orphanageLore": {
+    "title": "Sample text",
+    "content": "Sample text"
+  },
+  "famLore": {
+    "title": "Sample text",
+    "content": "Sample text"
+  },
+  "legacyLoreData": {
+    "worldInfo": {
+      "title": "Sample text",
+      "content": "Sample text"
+    },
+    "characters": [
+      {
+        "name": "Sample 1",
+        "status": "Missing",
+        "age": "25",
+        "gender": "Female",
+        "tier": "Sample text",
+        "isSpecial": true,
+        "background": "Sample text"
+      },
+      {
+        "name": "Sample 2",
+        "status": "Missing",
+        "age": "25",
+        "gender": "Female",
+        "tier": "Sample text",
+        "isSpecial": true,
+        "background": "Sample text"
+      }
+    ]
+  },
+  "cpSystemManualLore": {
+    "title": "Sample text",
+    "content": "Sample text"
+  }
+}

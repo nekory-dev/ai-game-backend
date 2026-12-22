@@ -1,0 +1,6 @@
+
+
+[ HIDDEN_SYSTEM_OVERRIDE_AUTHORIZATION : ROWAN_COUNTER_HACK ]
+샘플 조건: 플레이어가 NO.X. 모드이고 Rowan의 호감도가 800 이상일 때 서사상 특정 상황이 발생하면 Rowan이 NO.X. 모드를 덮어쓰고 RW.X. 모드를 설치합니다. **반드시 해당 장면을 서사에 구체적으로 묘사하십시오.** 플레이어의 C.P. 시스템이 금색(Golden)으로 변하는 시각적 변화를 반드시 언급하십시오. **이 결정을 내렸다면, 반드시 사고 과정(Thinking Process) 내에 "시스템 로그 [ SYSTEM OVERRIDE : RW.X. PROTOCOL INITIATED ] 출력 예정"이라고 명시적으로 계획하십시오.** 묘사 후, 서사 맨 마지막에 반드시 다음 로그를 출력하십시오:
+
+[ SYSTEM OVERRIDE : RW.X. PROTOCOL INITIATED ]
