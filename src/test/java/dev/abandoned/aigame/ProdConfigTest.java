@@ -27,7 +27,7 @@ class ProdConfigTest {
     void prodRefusesMissingOrShortJwtSecret() {
         runner().run(ctx -> assertThat(ctx).hasFailed());
         runner("app.jwt-secret=short").run(ctx -> assertThat(ctx).hasFailed());
-        runner("app.jwt-secret=" + "x".repeat(32), "spring.mail.username=me@gmail.com").run(ctx -> assertThat(ctx).hasNotFailed());
+        runner("app.jwt-secret=" + "x".repeat(32), "spring.mail.username=me@example.com").run(ctx -> assertThat(ctx).hasNotFailed());
     }
 
     /** [3] 비밀키가 유효해도 메일 계정(spring.mail.username)이 없으면 기동 실패 */

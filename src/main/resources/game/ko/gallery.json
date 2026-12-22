@@ -563,7 +563,7 @@
       "id": "place-harbor",
       "title": "더 하버 (The Harbor)",
       "description": "샘플 문구",
-      "imagePath": "https://picsum.photos/seed/slum/1200/800",
+      "imagePath": "https://picsum.photos/seed/sample-b/1200/800",
       "categories": [
         "facilities"
       ],
@@ -573,7 +573,7 @@
       "id": "obj-sandy",
       "title": "군용 가속 임플란트",
       "description": "샘플 문구",
-      "imagePath": "https://picsum.photos/seed/cyber/1200/800",
+      "imagePath": "https://picsum.photos/seed/sample-a/1200/800",
       "categories": [
         "cyberware"
       ],

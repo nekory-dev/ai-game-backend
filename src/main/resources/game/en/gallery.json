@@ -563,7 +563,7 @@
       "id": "place-harbor",
       "title": "The Harbor",
       "description": "Sample text",
-      "imagePath": "https://picsum.photos/seed/slum/1200/800",
+      "imagePath": "https://picsum.photos/seed/sample-b/1200/800",
       "categories": [
         "facilities"
       ],
@@ -573,7 +573,7 @@
       "id": "obj-sandy",
       "title": "Military Speed Implant",
       "description": "Sample text",
-      "imagePath": "https://picsum.photos/seed/cyber/1200/800",
+      "imagePath": "https://picsum.photos/seed/sample-a/1200/800",
       "categories": [
         "cyberware"
       ],
