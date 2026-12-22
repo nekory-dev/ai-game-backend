@@ -21,8 +21,8 @@ import org.springframework.test.context.TestPropertySource;
 @TestPropertySource(properties = {"app.user-key.enabled=true", "app.user-key.encryption-key=" + ApiKeyVaultTest.MASTER})
 class UserKeyApiTest extends ApiTestBase {
 
-    static final String KEY = "AIzaSyTEST-user-key_0123456789abcdefghij";
-    static final String KEY2 = "AIzaSyTEST-other-key_9876543210zyxwvutsr";
+    static final String KEY = "fakeKeyTEST-user-key_0123456789abcdefghij";
+    static final String KEY2 = "fakeKeyTEST-other-key_9876543210zyxwvutsr";
 
     @Autowired FakeGeminiGateway gemini;
     @Autowired UserRepository users;

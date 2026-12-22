@@ -1,0 +1,5 @@
+# 시험용 가짜 값이 과거 커밋에 남은 것 (실제 비밀 아님)
+# 가짜 API 키 상수(시험)
+b15d0450a9cfdb13538bb90e5aebd5a2fae9a4fd:src/test/java/dev/abandoned/aigame/userkey/UserKeyApiTest.java:generic-api-key:25
+# 시험에서 즉석 생성하는 가짜 RSA 키의 머리말 문자열
+4503ec159c86ab293dfd586dae5864a7300df011:src/test/java/dev/abandoned/aigame/config/secrets/GcpSecretStoreTest.java:private-key:26

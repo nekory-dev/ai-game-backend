@@ -13,7 +13,7 @@ class ApiKeyVaultTest {
 
     /** "0123456789abcdef0123456789abcdef" (32바이트) 의 base64. 시험 전용 값. */
     static final String MASTER = "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=";
-    static final String KEY = "AIzaSyTEST-user-key_0123456789abcdefghij";
+    static final String KEY = "fakeKeyTEST-user-key_0123456789abcdefghij";
 
     private static ApiKeyVault vault(String master, int version) {
         AppProperties props = new AppProperties();

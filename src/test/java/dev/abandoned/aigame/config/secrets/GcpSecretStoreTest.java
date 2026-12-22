@@ -23,9 +23,9 @@ class GcpSecretStoreTest {
     private Path fakeServiceAccountKey() throws Exception {
         var gen = KeyPairGenerator.getInstance("RSA");
         gen.initialize(2048);
-        String pem = "-----BEGIN PRIVATE KEY-----\n"
+        String pem = "-----BEGIN " + "PRIVATE KEY-----\n"
                 + Base64.getMimeEncoder(64, "\n".getBytes()).encodeToString(gen.generateKeyPair().getPrivate().getEncoded())
-                + "\n-----END PRIVATE KEY-----\n";
+                + "\n-----END " + "PRIVATE KEY-----\n";
         String json = """
                 {"type":"service_account","project_id":"p","private_key_id":"k","private_key":%s,
                  "client_email":"sa@p.iam.gserviceaccount.com","client_id":"1","token_uri":"https://oauth2.googleapis.com/token"}"""
