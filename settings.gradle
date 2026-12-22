@@ -1,0 +1,2 @@
+// 루트 프로젝트명 (bootJar 파일명의 기준)
+rootProject.name = 'ai-game-backend'

@@ -1,0 +1,57 @@
+HELP.md
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+.env
+
+### SCREAT ###
+gcp-key.json
+*-key.json
+
+.DS_Store
+
+# production deploy: real settings and the secret files fetched from Secret Manager
+deploy/.env.prod
+deploy/secrets/
+
+# 로컬 도구 설정 및 세션 캐시
+.claude/
+comm/manual/VM.txt
+ADMIN_PLAN.txt
+CLAUDE.md
+# 개발자 소통 폴더 (비공개)
+comm/

@@ -1,0 +1,26 @@
+# 테스트 프로파일 설정: 외부 서비스 호출 차단, 속도 제한 해제
+app:
+  languages:
+    enabled: ko
+  # 로컬 .env 의 값(DotenvEnvironmentPostProcessor)이 테스트에 섞이지 않도록 크레딧과 결제는 꺼 둔다. 켜야 하는 테스트는 @TestPropertySource 로 켠다.
+  credit:
+    enabled: false
+  payment:
+    enabled: false
+  terms:
+    required: false        # 약관 동의는 전용 테스트(TermsApiTest)에서만 켠다. 다른 테스트의 가입 요청에는 약관 버전이 없다.
+  user-key:
+    enabled: false         # 사용자 API 키는 전용 테스트에서만 켠다
+  legacy-gemini-api: true   # 무상태 Gemini 라우트는 기본 off, 해당 테스트에는 필요
+  secrets:
+    provider: env          # 로컬 .env 와 무관하게 테스트는 Google 호출 금지
+    credentials-file: ""
+  rate-limit:
+    auth-per-15-min: 100000
+    ai-per-min: 100000
+    user-key-per-min: 100000
+# Testcontainers 로그 억제
+logging:
+  level:
+    org.testcontainers: warn
+    com.github.dockerjava: warn

@@ -1,0 +1,26 @@
+# 로컬 개발용 MySQL: docker compose --env-file /dev/null -f docker-compose.dev.yml up -d
+# 앱의 .env 는 compose 용이 아니므로 --env-file /dev/null 필수.
+# 호스트 포트 3308 사용 (기존 3306/3307 MySQL 과 충돌 방지). 데이터는 명명 볼륨에 보존, 컨테이너 삭제 시에도 유지.
+services:
+  mysql:
+    image: mysql:latest
+    container_name: cp-mysql
+    restart: unless-stopped
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_0900_ai_ci"]
+    environment:
+      MYSQL_DATABASE: aigame
+      MYSQL_USER: aigame
+      MYSQL_PASSWORD: aigame
+      MYSQL_ROOT_PASSWORD: root1234
+    ports:
+      - "3308:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uaigame", "-paigame"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+volumes:
+  mysql-data:
+    name: aigame-mysql-data
