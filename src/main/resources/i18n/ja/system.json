@@ -23,7 +23,7 @@
   "system.click_to_expand_vector_data": "CLICK_TO_EXPAND_VECTOR_DATA...",
   "system.access_denied_neural_sync_required": "ACCESS DENIED: NEURAL SYNC REQUIRED",
   "system.k003": "現在検出されている神経リンクは、ユーザー定義の識別子(Custom Neural ID)を使用しています。",
-  "system.k004": "社会関係分析マトリクスを有効にするには、ナイトシティの住人と最低1回以上の直接的なやり取り(会話)を行い、神経の基礎データを同期する必要があります。",
+  "system.k004": "社会関係分析マトリクスを有効にするには、ハーバーシティの住人と最低1回以上の直接的なやり取り(会話)を行い、神経の基礎データを同期する必要があります。",
   "system.k005": "> NEURAL SYNCHRONIZATION ANALYSIS...",
   "system.k006": "> TRACKING {relationshipsCount}QUANTIFIABLE BONDS.",
   "system.memory_bank_metrics": "MEMORY_BANK_METRICS",

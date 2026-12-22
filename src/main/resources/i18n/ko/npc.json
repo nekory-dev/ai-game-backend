@@ -10,7 +10,7 @@
   "npc.processing": "PROCESSING...",
   "npc.update_background": "UPDATE BACKGROUND",
   "npc.generate_core_db": "GENERATE CORE DB",
-  "npc.victordeceased": "victorDeceased",
+  "npc.carlosdeceased": "victorDeceased",
   "npc.deceased": "DECEASED",
   "npc.critical_data_corruption": "CRITICAL_DATA_CORRUPTION",
   "npc.age_gender": "AGE / GENDER",

@@ -19,18 +19,18 @@ class JapaneseNamePatternTest {
     @Test
     void namesAreFoundButWordsContainingThemAreNot() {
         for (String ok : new String[] {"ノアが笑った", "「ノア」と呼ぶ", "ローワンとノア", "ノア、来て", "アレックスはノアを見た"}) assertThat(finds(CharacterNames.JA_NOA, ok)).as(ok).isTrue();
-        for (String word : new String[] {"リアル", "リアクション", "エリア", "マリア", "ジュリア", "リアリティ"}) assertThat(finds(CharacterNames.JA_NOA, word)).as(word).isFalse();
+        for (String word : new String[] {"ノアール", "ノアキャスト", "ハノア", "ジュノア", "ミノア"}) assertThat(finds(CharacterNames.JA_NOA, word)).as(word).isFalse();
         assertThat(finds(CharacterNames.JA_ROWAN, "ローワンは言った")).isTrue();
-        for (String word : new String[] {"ミナミ", "ミナト", "カミナリ"}) assertThat(finds(CharacterNames.JA_ROWAN, word)).as(word).isFalse();
+        for (String word : new String[] {"ローワンド", "クローワン", "ローワンタ"}) assertThat(finds(CharacterNames.JA_ROWAN, word)).as(word).isFalse();
         for (String ok : new String[] {"エコーは目を開けた", "イブが笑う"}) assertThat(finds(CharacterNames.JA_ECHO, ok)).as(ok).isTrue();
-        for (String word : new String[] {"イブニング", "クリスマスイブニング", "イヴォーク"}) assertThat(finds(CharacterNames.JA_ECHO, word)).as(word).isFalse();
+        for (String word : new String[] {"エコーバック", "エコールーム", "リバーエコー"}) assertThat(finds(CharacterNames.JA_ECHO, word)).as(word).isFalse();
     }
 
     /** [2] 이름이 공개되기 전에는 Noa의 이름만 토큰으로 가려지고, 같은 글자의 다른 단어는 그대로다 */
     @Test
     void redactionMasksTheNameButNotLookalikeWords() {
-        assertThat(TextRedactor.redact("ノアは静かに笑った。リアルな夢だった。エリアを離れた。", locked()))
-                .isEqualTo("{{NOA_NAME}}は静かに笑った。リアルな夢だった。エリアを離れた。");
+        assertThat(TextRedactor.redact("ノアは静かに笑った。ノアールな夢だった。ハノアを離れた。", locked()))
+                .isEqualTo("{{NOA_NAME}}は静かに笑った。ノアールな夢だった。ハノアを離れた。");
     }
 
     /** [3] 이름표는 일본어 표기를 인물로 인식하고, Echo의 다른 표기도 받는다. 일본어 게임은 가타카나 이름이 화면 이름이라 영문 이름을 붙이지 않는다 */
