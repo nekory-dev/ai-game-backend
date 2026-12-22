@@ -1,0 +1,4 @@
+- **${npc.name}**:
+  - **Tier**: ${npc.tier}
+  - **Job**: Sample job
+  - **Key information**: Summary of a character who has not been disclosed yet. (Sample)

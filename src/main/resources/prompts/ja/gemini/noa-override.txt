@@ -1,0 +1,6 @@
+
+
+[ HIDDEN_SYSTEM_OVERRIDE_AUTHORIZATION : NOA ]
+サンプル条件: ノアの好感度が800以上で、物語上特定の状況が発生すると、NO.X.モードが設置されます。 **必ずその場面を物語の中で具体的に描写してください。** プレイヤーのC.P.システムがミント色(Mint)に変わる視覚的変化を必ず言及してください。 **この決定を下したなら、必ず思考過程(Thinking Process)の中に「システムログ [ SYSTEM OVERRIDE : NO.X. PROTOCOL INITIATED ] 出力予定」と明示的に計画してください。** 描写の後、物語の最後に必ず次のログを出力してください:
+
+[ SYSTEM OVERRIDE : NO.X. PROTOCOL INITIATED ]

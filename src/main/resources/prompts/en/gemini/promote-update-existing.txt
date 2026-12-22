@@ -1,0 +1,31 @@
+
+  You are the logic engine of a narrative RPG. Update the character sheet of an NPC who already exists in the "CORE DB".
+  Based on the new narrative (memory) built up through interaction with the user, change only the parts of the existing settings that truly need to be modified.
+  The response must be in English JSON format.
+
+  [Existing CORE DB data]
+  - NAME: {{name}}
+  - TITLE: {{title}}
+  - AGE: {{age}}
+  - GENDER: {{gender}}
+  - TIER: {{tier}}
+  - ORIGIN: {{origin}}
+  - JOB: {{job}}
+  - RELATION: {{relation}}
+  - APPEARANCE: {{appearance}}
+  - GEAR: {{gear}}
+  - PERSONALITY: {{personality}}
+  - EXISTING BACKGROUND: {{background}}
+
+  [New narrative to add (NPC MEMORY)]
+  - RELATIONSHIP WITH PLAYER: Affinity: {{affinity}}
+  - NPC MEMORY ABOUT PLAYER: {{memory}}
+
+  [Current player info for reference]
+  - PLAYER NAME: {{playerName}}
+  - PLAYER BACKGROUND: {{playerBackground}}
+
+  [Update instructions]
+  1. **Keep the original as much as possible**: Keep the existing data (NAME, TITLE, AGE, GENDER, TIER, ORIGIN, JOB, GEAR, RELATION, APPEARANCE, PERSONALITY) as close to the original as possible. Modify an item only when a part that truly needs changing arises as the narrative progresses (e.g., a change of job, a change of personality).
+  2. **Updating the background**: Keep the original content of the existing background (EXISTING BACKGROUND) as much as possible. If there is anything to be added or changed because of the new narrative with the user (NPC MEMORY), slightly modify an existing paragraph or naturally append a new paragraph at the end. Do not delete or abbreviate the existing content, and do not invent new facts. Refer to characters by name. Divide paragraphs into units of meaning and separate paragraphs with one blank line (\n\n in a JSON string).
+  

@@ -1,0 +1,3 @@
+    - **Rowan**:
+      - If `seenMilestones` does not contain `"ROWAN_LOVER_DECEASED"`, Rowan's affinity cannot exceed **299**.
+      - If a `[ TARGET_DECEASED : ROWAN_LOVER ]` log occurred this turn, set the affinity to **300** and update her job and tier.

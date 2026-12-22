@@ -1,0 +1,5 @@
+### 🚨 HIDDEN CHARACTER LOCKED (CRITICAL) 🚨 ###
+- **[ Information concealment rule (sample) ]**:
+  - The player ("${profile.name}") does not yet know the hidden facts about Echo.
+  - Do not mention or hint at them anywhere in narration, description, or inner thoughts.
+  - The only ways to learn them are (1) an encounter and (2) her own confession.

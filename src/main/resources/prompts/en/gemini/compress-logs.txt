@@ -1,0 +1,9 @@
+
+The following is a record of past events from a narrative RPG.
+Summarize these records into concise, essential content of 1 to 3 sentences and compress them into long-term memory.
+Include only the player's main actions, changes in relationships with important NPCs, and the outcomes of key events.
+
+[ Past records ]
+{{logs}}
+
+Summarized long-term memory (1 to 3 sentences):

@@ -1,0 +1,4 @@
+- **${npc.name}**:
+  - **Tier**: ${npc.tier}
+  - **Job**: ${npc.job}
+  - **Key info**: ${npc.background}

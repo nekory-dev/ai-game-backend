@@ -1,0 +1,6 @@
+
+15. **Gate event follow-up (sample)**:
+    - If the narrative includes an `[ TARGET_DECEASED : ROWAN_LOVER ]` log, you must update the target's `status` to `"Deceased"` and update Rowan's job and tier.
+
+[ LEGACY_LEGENDS_SPECS ]
+${legacySpecs}

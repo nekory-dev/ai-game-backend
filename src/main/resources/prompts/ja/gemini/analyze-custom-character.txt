@@ -1,0 +1,24 @@
+
+  あなたは物語RPGのロジックエンジンです。次のユーザー入力データをもとに、「CORE DB」用のNPCキャラクターシートを生成してください。
+  応答は必ず日本語のJSON形式でなければなりません。
+
+  [ユーザー入力データ (以下の値を必ずそのまま使うこと)]
+  - NAME: {{name}}
+  - AGE: {{age}}
+  - GENDER: {{gender}}
+  - TIER: {{tier}}
+  - CYBERWARE: {{cyberware}}
+  - BACKGROUND_CONCEPT: {{background}}
+
+  [参考にする現在のプレイヤーおよび主要人物の情報]
+  - PLAYER NAME: {{playerName}}
+  - PLAYER BACKGROUND: {{playerBackground}}
+  - OTHER CORE CHARACTERS:
+{{coreDataSummary}}
+
+  [生成指針]
+  1.  **入力値優先の原則**: 'NAME'、'GENDER'、'TIER'は絶対に変更禁止。'AGE'、'CYBERWARE'は必要なら生成。
+  2.  **AI生成 (簡潔な要約)**: title、origin、job、relation、appearance、personality の各フィールドは簡潔に要約。
+  3.  **AI生成 (原文の整え)**: 'background'フィールドは BACKGROUND_CONCEPT を整えて書く。原文のすべての事実、人物関係、感情の強さを維持し、新しい設定や事件や感情を追加したり、あるものを削除・短縮したりしないこと。途切れた文のつなぎ、不自然な表現、誤字脱字の修正だけを行う。分量は原文以上にするが、原文が短ければ短いままにして、作り足して増やさないこと。人物は名前で叙述。段落は意味のまとまりで分け、段落の間は空行一つ(JSON文字列では\n\n)で区切る。(例: 出身と所属 / 人物関係 / 現在の立場)
+  4.  **必須装備 (Gear)**: 'gear'フィールドには、入力された'CYBERWARE'のほかに、必ず**"C.P. (Cognitive Profiler)"**を含めてください。(例: "加速インプラント, C.P. (Cognitive Profiler)")
+  

@@ -1,0 +1,5 @@
+
+- Surrounding threat level: ${threatLevel}
+- Equipped cyberware: ${cyberware}
+* Instruction: Be sure to take the state above (affinity, injuries, etc.) into account and reflect it naturally in the story.
+* **[ IMPORTANT ] Check the cyberware**: If the cyberware is **RW.X.** the player is in sample mode A; if it is **NO.X.** the player is in sample mode B. Narrate the NPCs' reactions accordingly.

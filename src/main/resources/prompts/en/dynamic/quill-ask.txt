@@ -1,0 +1,4 @@
+### 🚨 SPECIAL EVENT (REQUIRED THIS TURN) 🚨 ###
+- End this turn with the scene where Noa brings up a request to the player. Do not state the details of the request.
+- Stop the narration right after the request and wait for the player's answer.
+- You must output the `[ LOG : RESCUE_REQUEST ]` log at the end of the narrative.

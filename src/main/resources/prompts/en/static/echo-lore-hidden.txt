@@ -1,0 +1,5 @@
+
+- **[ Information concealment rule (sample) ]**:
+  - The player ("${profile.name}") does not yet know the hidden facts about Echo.
+  - Not only in dialogue but also in narration, description, and characters' inner thoughts, do not mention or hint at those hidden facts.
+  - The player can learn them only in two ways: an encounter (`[ LOG : ECHO_ENCOUNTERED ]`) or her own confession (`[ LOG : ECHO_REVELATION ]`).

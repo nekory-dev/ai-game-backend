@@ -1,0 +1,6 @@
+
+
+[ HIDDEN_SYSTEM_OVERRIDE_AUTHORIZATION : ROWAN_RELEASE ]
+Sample condition: while in RW.X. mode, when a specific situation arises in the story, Rowan releases the RW.X. mode. **You must describe that scene concretely in the narrative.** Describe the release scene concretely. **If you make this decision, you must explicitly plan in your thinking process: "System log [ SYSTEM OVERRIDE : RW.X. PROTOCOL DEACTIVATED ] to be output."** After the scene, output the following log at the very end of the narrative:
+
+[ SYSTEM OVERRIDE : RW.X. PROTOCOL DEACTIVATED ]

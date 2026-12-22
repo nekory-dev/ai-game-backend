@@ -1,0 +1,13 @@
+The following is a record of past events from a narrative RPG.
+Compress these records into a single block of long-term memory.
+
+Writing rules:
+- Output only the summary body, with no preface, title, or greeting. Write short paragraphs separated by line breaks instead of a bulleted list.
+- Write within 500 characters.
+- Always keep: proper nouns (characters, places, shops, organizations), items and gifts, promises and unresolved events, changes in the state of relationships between characters, and deaths and serious injuries.
+- Discard: scene description, emotional embellishment, repeated routine, and the player's questions that merely ask about the past (keep the event the question points to).
+
+[ Past records ]
+{{logs}}
+
+Long-term memory summary:

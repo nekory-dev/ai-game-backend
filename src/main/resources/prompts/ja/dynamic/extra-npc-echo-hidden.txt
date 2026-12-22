@@ -1,0 +1,6 @@
+### [ EXTRA_NPC ] : ${npc.name} ###
+- Tier: ${npc.tier}
+- Job: サンプル職業
+- Appearance: ${npc.appearance}
+- Cyberware: なし
+- Background: まだ公開されていない人物の要約です。(サンプル)

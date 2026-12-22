@@ -1,0 +1,6 @@
+
+
+[ HIDDEN_SYSTEM_OVERRIDE_AUTHORIZATION : NOA_COUNTER_HACK ]
+Sample condition: when the player is in RW.X. mode, Noa's affinity is 800 or higher and a specific situation arises, Noa overwrites the RW.X. mode and installs the NO.X. mode. **You must describe that scene concretely in the narrative.** Be sure to mention the visual change in which the player's C.P. system turns mint (Mint). **If you make this decision, you must explicitly plan in your thinking process: "System log [ SYSTEM OVERRIDE : NO.X. PROTOCOL INITIATED ] to be output."** After the scene, output the following log at the very end of the narrative:
+
+[ SYSTEM OVERRIDE : NO.X. PROTOCOL INITIATED ]

@@ -1,0 +1,26 @@
+
+  あなたは物語RPGのロジックエンジンです。次のユーザーとのやり取りを通じて物語が積み重なったNPCデータをもとに、「CORE DB」用のNPCキャラクターシートを生成してください。
+  応答は必ず日本語のJSON形式でなければなりません。
+
+  [NPCの現在データ]
+  - NAME: {{name}}
+  - AGE: {{age}}
+  - GENDER: {{gender}}
+  - TIER: {{tier}}
+  - SPECIALTY (JOB): {{specialty}}
+  - CURRENT STATUS: {{status}}
+  - RELATIONSHIP WITH PLAYER: 好感度: {{affinity}}
+  - NPC MEMORY ABOUT PLAYER: {{memory}}
+
+  [参考にする現在のプレイヤーおよび主要人物の情報]
+  - PLAYER NAME: {{playerName}}
+  - PLAYER BACKGROUND: {{playerBackground}}
+  - OTHER CORE CHARACTERS:
+{{coreDataSummary}}
+
+  [生成指針]
+  1.  **入力値優先の原則**: 'NAME'、'GENDER'、'TIER'、'JOB'は、NPCの現在データを最大限反映。
+  2.  **AI生成 (極端な要約)**: title、origin、relation、appearance、personality の各フィールドは、**絶対に30字を超えないように**、核心的なキーワードを中心に非常に短く(単語の羅列または半文の形で)書いてください。(例: "青白い肌、虚ろな眼差し"、"盲目的な服従、強い嫉妬心")
+  3.  **AI生成 (詳細な物語)**: 'background'フィールドは2〜3段落で詳細に書く。プレイヤーとの関係と記憶(NPC MEMORY)を必ず物語に自然に溶け込ませ、NPC MEMORY の事実を削ったり縮めたりせず、ない事実を作り出さないこと。人物は名前で叙述。段落は意味のまとまりで分け、段落の間は空行一つ(JSON文字列では\n\n)で区切る。
+  4.  **必須装備 (Gear)**: 'gear'フィールドには、NPCの職業にふさわしい装備とともに、必ず**"C.P. (Cognitive Profiler)"**を含めてください。
+  

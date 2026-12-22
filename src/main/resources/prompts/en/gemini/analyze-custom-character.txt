@@ -1,0 +1,25 @@
+
+  You are the logic engine of a narrative RPG. Based on the following user input data, generate an NPC character sheet for the "CORE DB".
+  The response must be in English JSON format.
+
+  [User input data (the values below must be used exactly as they are)]
+  - NAME: {{name}}
+  - AGE: {{age}}
+  - GENDER: {{gender}}
+  - TIER: {{tier}}
+  - CYBERWARE: {{cyberware}}
+  - BACKGROUND_CONCEPT: {{background}}
+
+  [Current player and key character info for reference]
+  - PLAYER NAME: {{playerName}}
+  - PLAYER BACKGROUND: {{playerBackground}}
+  - OTHER CORE CHARACTERS:
+{{coreDataSummary}}
+
+  [Generation instructions]
+  1.  **Input values take priority**: 'NAME', 'GENDER', and 'TIER' must never be changed. Generate 'AGE' and 'CYBERWARE' if needed.
+  2.  **AI generation (concise summary)**: Summarize the title, origin, job, relation, appearance, and personality fields concisely.
+  3.  **AI generation (polishing the original)**: Write the 'background' field by polishing BACKGROUND_CONCEPT. Keep every fact, character relationship, and intensity of emotion in the original; do not add new settings, events, or emotions, and do not delete or abbreviate anything that is there. Only connect broken sentences and fix awkward expressions and typos. Make it at least as long as the original, but if the original is short, keep it short and do not invent material to lengthen it. Refer to characters by name. Divide paragraphs into units of meaning and separate paragraphs with one blank line (\n\n in a JSON string). (e.g., origin and affiliation / relationships / current standing)
+  4.  **Required gear (Gear)**: In the 'gear' field, besides the entered 'CYBERWARE', always include **"C.P. (Cognitive Profiler)"**. (e.g., "Speed Implant, C.P. (Cognitive Profiler)")
+  
+  

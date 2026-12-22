@@ -1,0 +1,5 @@
+
+### 📊 CURRENT IN-GAME STATUS (CRITICAL CONTEXT) ###
+- Vitality: ${vitality}% / Stability: ${neuralStability}%
+- Injuries: ${injuries}
+- Affinity that NPCs have toward the player (${profile.name}):  

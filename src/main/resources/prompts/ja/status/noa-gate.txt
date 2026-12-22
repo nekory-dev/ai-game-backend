@@ -1,0 +1,3 @@
+    - **ノア(Noa)**:
+      - `seenMilestones`に`"NOA_NAME_REVEALED"`がなければ、ノアの好感度は**149**を超えられません。
+      - 今回のターンに`[ IDENTITY_REVEALED : NOA_NAME ]`ログが発生したなら、好感度を**150**に設定してください。

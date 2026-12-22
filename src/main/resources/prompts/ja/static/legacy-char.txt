@@ -1,0 +1,4 @@
+- **${char.name}**:
+  - **身分**: ${char.status}
+  - **ティア**: ${char.tier}
+  - **中核情報**: ${char.background}

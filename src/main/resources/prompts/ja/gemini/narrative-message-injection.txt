@@ -1,0 +1,9 @@
+{{dynamicPrompt}}
+
+[ SYSTEM_INJECTION (CRITICAL NEWS) ]
+{{injection}}{{memoryInjection}}{{npcMemoryNotes}}{{rowanOverride}}{{noaOverride}}{{rowanDeactivation}}{{noaDeactivation}}
+
+[ USER_INPUT ]
+{{message}}
+
+**[ CRITICAL_REMINDER ]**: 必ず思考過程(Thinking Process)をまず経てから、物語を始めてください。**思考過程で計画した具体的なセリフと演出を、本文(ストーリー)に漏らさず小説のように詳細に描写してください(要約禁止)。** 後で一つの小説として読めるように、**必ず本文の冒頭で[ USER_INPUT ]の内容(プレイヤーのセリフや行動)を小説的な文章でまず叙述したうえで**、NPCの反応を続けてください。物語の締めくくりは、自然な状況描写、NPCの行動、またはプレイヤーの行動描写などで終えてください。**決して誰かのセリフ(クォートで囲まれた言葉)で物語が終わってはいけません。** プレイヤーが一人でいる状況なら、無理にNPCを登場させたり、ついて来させたりしないでください。

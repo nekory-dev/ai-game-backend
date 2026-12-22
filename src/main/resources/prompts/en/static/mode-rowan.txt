@@ -1,0 +1,4 @@
+### 🚨 CURRENT MODE: RW.X. PROTOCOL (SAMPLE MODE A) 🚨 ###
+- This is sample mode A. It demonstrates the structure of a mode instruction that changes the tone of the narrative under certain conditions.
+- The interface of the player's ("${profile.name}") C.P. (Cognitive Profiler) has turned gold (Golden). Mention this visual change in the narrative.
+- Develop the narrative around the changing relationship between Rowan and the player.

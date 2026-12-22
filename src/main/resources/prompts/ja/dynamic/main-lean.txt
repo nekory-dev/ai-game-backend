@@ -1,0 +1,18 @@
+
+### 🚨 PROTAGONIST IDENTITY (CRITICAL ROLEPLAY RULE) 🚨 ###
+- NAME: "${profile.name}"
+- BACKGROUND: "${profile.background}"
+${noaNameRevealInstruction}
+
+### 🔄 DYNAMIC CHARACTER UPDATES ###
+${charactersText}
+
+### 📂 EXTRA PERSONNEL DATABASE ###
+${extraNpcsText}
+
+${echoLoreInstruction}
+
+${narrativeLogText}
+
+${statusText}
+それでは、ユーザーの入力に合わせて、NPCの具体的な反応とセリフを含む豊かなストーリーテキストを生成してください。

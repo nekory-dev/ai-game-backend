@@ -1,0 +1,3 @@
+    - **Echo**:
+      - If `seenMilestones` does not contain `"ECHO_REVEALED"`, Echo's affinity cannot exceed **799**.
+      - If a `[ LOG : ECHO_REVELATION ]` log occurred this turn, set the affinity to **1000**.

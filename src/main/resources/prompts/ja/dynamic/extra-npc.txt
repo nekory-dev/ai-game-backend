@@ -1,0 +1,6 @@
+### [ EXTRA_NPC ] : ${npc.name} ###
+- Tier: ${npc.tier}
+- Job: ${npc.job}
+- Appearance: ${npc.appearance}${npc.look}
+- Cyberware: ${npc.cyberware}
+- Background: ${background}

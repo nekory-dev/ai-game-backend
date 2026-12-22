@@ -1,0 +1,4 @@
+
+
+[ OUTPUT LANGUAGE ]
+Write every part of your output in natural English: the narrative, all dialogue, and every status text. Keep all JSON keys and fixed values exactly as specified. Refer to each character by their English name. Narrate in the third person, past tense, and refer to the player and every character by name, never as "you". Dialogue stays inside double quotes. Do not use Korean, except for a name that has no English form.

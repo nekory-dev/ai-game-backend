@@ -1,6 +1,6 @@
 # ai-game-backend
 
-[English](#english) | [한국어](#한국어)
+[English](#english) | [한국어](#한국어) | [日本語](README.ja.md)
 
 ## English
 
@@ -25,6 +25,16 @@ Companion repository: [`ai-game-frontend`](https://github.com/nekory-dev/ai-game
 | **Accounts and safety.** Email verification, invite gate, session cookies, rate limiting, admin API on a separate host with audit log. | `auth/`, `invite/`, `security/`, `admin/` |
 | **Game sessions.** Turn pipeline, memory compression, vector memory, save slots, a single-instance session guard. | `game/session/`, `vectors/`, `saves/` |
 | **Data-driven content.** Characters are plain Markdown files validated at startup; i18n (ko/en/ja) with drift detection in the full project. | `game/markdown/`, `resources/game`, `resources/i18n` |
+
+### Languages
+
+UI texts, game data and prompts exist in Korean, English and Japanese (`resources/i18n`, `resources/game`, `resources/prompts`). Korean is the source of truth and the default; the others are opened with an environment variable and fall back to Korean for anything missing:
+
+```bash
+APP_ENABLED_LANGUAGES=ko,en,ja ./gradlew bootRun
+```
+
+`LanguageDriftTest` records a hash of the Korean source next to every translated file (`_sources.json`) and fails when a source changes without its translation being reviewed (`DRIFT_REWRITE=1` refreshes the record). `MultiLanguageSampleTest` and `LanguageEnabledSampleApiTest` check identifiers, keys and placeholders across languages.
 
 ### Run
 
@@ -52,6 +62,8 @@ LLM(Google Gemini)이 서사를 만드는 텍스트 게임 백엔드의 **포트
 핵심 설계: 서버가 화면의 모든 글자를 내려주는 구조(조건을 달성한 계정에게만 별도 묶음 전달), 정보 노출 차단 모델과 노출 검사 시험,
 AI 전용 비밀 설정 칸, 두 단계 턴 처리와 LLM 호출 게이트웨이, 비용 한도와 크레딧 원장, 결제 흐름, 인증과 관리자 보호, 저장과 기억 압축.
 위 표의 위치를 따라가며 읽으면 됩니다.
+
+다국어: 화면 문구, 게임 데이터, 프롬프트가 한국어, 영어, 일본어로 있습니다. 한국어가 원본이며 기본이고, 나머지는 `APP_ENABLED_LANGUAGES=ko,en,ja` 로 엽니다. `LanguageDriftTest` 가 한국어 원본의 해시를 번역 파일 옆(`_sources.json`)에 기록해 번역이 어긋나면 실패합니다.
 
 실행: `docker compose -f docker-compose.dev.yml up -d` 로 MySQL 을 띄우고, `./gradlew test`(Docker 필요)로 시험을 돌립니다.
 

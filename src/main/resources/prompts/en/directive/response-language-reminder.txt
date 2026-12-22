@@ -1,0 +1,3 @@
+
+
+[ OUTPUT LANGUAGE REMINDER ] Write the whole response in English (third person, past tense, characters referred to by name). Keep JSON keys and fixed values unchanged.

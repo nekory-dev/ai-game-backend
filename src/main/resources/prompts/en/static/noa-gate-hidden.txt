@@ -1,0 +1,4 @@
+2.  **Noa** - gate rule (sample):
+    - **Noa has not yet revealed her name. Do not use the name Noa anywhere in dialogue or narration; refer to her with an expression such as "the unknown woman".**
+    - Until the name is revealed, keep Noa's affinity from exceeding **149**.
+    - When the scene where Noa reveals her name happens, you must output the `[ IDENTITY_REVEALED : NOA_NAME ]` log at the end of the narrative.

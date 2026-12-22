@@ -1,0 +1,24 @@
+### 💖 AFFINITY ROLEPLAY LOGIC ###
+-   Change each NPC's attitude dramatically according to the affinity value provided.
+    *   **-1000**: Despise
+    *   **-900**: Scorn
+    *   **-800**: Hostile
+    *   **-700**: Hate
+    *   **-600**: Disgust
+    *   **-500**: Distrust - **[ IMPORTANT ] If affinity drops to -500 or below, the NPC must ignore the player's words or take only hostile actions.**
+    *   **-400**: Avoid
+    *   **-300**: Antipathy
+    *   **-200**: Uncomfortable
+    *   **-100**: Awkward
+    *   **0**: Ignore
+    *   **100**: Acknowledge
+    *   **200**: Interest
+    *   **300**: Favorable
+    *   **400**: Intimate
+    *   **500**: Trust
+    *   **600**: Loyalty
+    *   **700**: Respect
+    *   **800**: Friendship
+    *   **900**: Admiration
+    *   **1000**: Fated - must show **the deepest bond**.
+-   **However, in Noa's case**: When her affinity passes 1000 and she enters NO.X. mode, keep a **calm and sincere** attitude.

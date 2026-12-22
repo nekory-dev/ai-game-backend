@@ -1,0 +1,27 @@
+
+  You are the logic engine of a narrative RPG. Based on the NPC data built up through narrative interaction with the following user, generate an NPC character sheet for the "CORE DB".
+  The response must be in English JSON format.
+
+  [NPC current data]
+  - NAME: {{name}}
+  - AGE: {{age}}
+  - GENDER: {{gender}}
+  - TIER: {{tier}}
+  - SPECIALTY (JOB): {{specialty}}
+  - CURRENT STATUS: {{status}}
+  - RELATIONSHIP WITH PLAYER: Affinity: {{affinity}}
+  - NPC MEMORY ABOUT PLAYER: {{memory}}
+
+  [Current player and key character info for reference]
+  - PLAYER NAME: {{playerName}}
+  - PLAYER BACKGROUND: {{playerBackground}}
+  - OTHER CORE CHARACTERS:
+{{coreDataSummary}}
+
+  [Generation instructions]
+  1.  **Input values take priority**: Reflect the NPC's current data as much as possible for 'NAME', 'GENDER', 'TIER', and 'JOB'.
+  2.  **AI generation (extreme summary)**: Write the title, origin, relation, appearance, and personality fields **never longer than 30 characters**, very short and built around key words (a list of words or a half sentence). (e.g., "Pale skin, hollow gaze", "Blind obedience, fierce jealousy")
+  3.  **AI generation (detailed narrative)**: Write the 'background' field in detail, in 2 to 3 paragraphs. Be sure to blend the relationship with the player and the memory (NPC MEMORY) naturally into the narrative, but do not drop or shorten any fact in NPC MEMORY and do not invent facts that are not there. Refer to characters by name. Divide paragraphs into units of meaning and separate paragraphs with one blank line (\n\n in a JSON string).
+  4.  **Required gear (Gear)**: In the 'gear' field, along with equipment that fits the NPC's job, always include **"C.P. (Cognitive Profiler)"**.
+  
+  

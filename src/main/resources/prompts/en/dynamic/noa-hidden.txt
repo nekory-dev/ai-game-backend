@@ -1,0 +1,4 @@
+### 🚨 CHARACTER IDENTITY STATUS (CRITICAL) 🚨 ###
+- **Noa has not revealed her name. Do not use the name Noa anywhere in the narrative.**
+- When affinity is 100 or higher she starts to trust the player. Until she reveals her name, keep her affinity from exceeding **149**.
+- When the scene where she reveals her name happens, you must output the `[ IDENTITY_REVEALED : NOA_NAME ]` log at the end of the narrative.

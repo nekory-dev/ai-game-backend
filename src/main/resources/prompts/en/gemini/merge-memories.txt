@@ -1,0 +1,13 @@
+The following are long-term memory summaries from a narrative RPG, listed from oldest to newest.
+Merge these summaries into one storyline in chronological order.
+
+Writing rules:
+- Output only the storyline body, with no preface, title, or greeting. Write short paragraphs separated by line breaks instead of a bulleted list.
+- Write within {{limit}} characters.
+- Always keep: proper nouns (characters, places, shops, organizations), promises and unresolved events, the currently valid state of relationships and how it changed, and deaths and serious injuries.
+- The older something is, the shorter you cut it, and where later events overturned something, keep only the latest state.
+
+[ Long-term memory summaries ]
+{{memories}}
+
+Merged storyline: 

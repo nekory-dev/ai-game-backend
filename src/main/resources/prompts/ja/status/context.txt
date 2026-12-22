@@ -1,0 +1,20 @@
+
+[ KNOWN_CHARACTER_SPECS ]
+${charactersText}
+
+[ CURRENT_GAME_STATUS ]
+${statusJson}
+
+[ PLAYABLE_SUBJECT ]
+- NAME: "${profile.name}"
+- AGE: "${profile.age}"
+- GENDER: "${profile.gender}"
+
+[ USER_INPUT ]
+${userMessage}
+
+[ NARRATIVE_RESPONSE ]
+${narrative}
+
+${thinking}
+上のデータをもとに、更新されたGameStatus JSONを生成してください。

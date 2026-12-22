@@ -1,0 +1,6 @@
+
+
+[ HIDDEN_SYSTEM_OVERRIDE_AUTHORIZATION : NOA ]
+Sample condition: when Noa's affinity is 800 or higher and a specific situation arises in the story, the NO.X. mode is installed. **You must describe that scene concretely in the narrative.** Be sure to mention the visual change in which the player's C.P. system turns mint (Mint). **If you make this decision, you must explicitly plan in your thinking process: "System log [ SYSTEM OVERRIDE : NO.X. PROTOCOL INITIATED ] to be output."** After the scene, output the following log at the very end of the narrative:
+
+[ SYSTEM OVERRIDE : NO.X. PROTOCOL INITIATED ]

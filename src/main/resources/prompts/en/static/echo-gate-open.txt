@@ -1,0 +1,4 @@
+3.  **Echo** - gate rule (sample):
+    - When the player enters a specific location, an encounter event with Echo occurs. When the encounter scene ends, output the `[ LOG : ECHO_ENCOUNTERED ]` log at the end of the narrative.
+    - After the encounter, if affinity is 600 or higher and a decisive event occurs, Echo may reveal hidden information. In that case output the `[ LOG : ECHO_REVELATION ]` log at the end of the narrative.
+    - Until this log is output, keep Echo's affinity from exceeding **799**.

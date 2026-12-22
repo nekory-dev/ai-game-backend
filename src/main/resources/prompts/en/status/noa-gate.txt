@@ -1,0 +1,3 @@
+    - **Noa**:
+      - If `seenMilestones` does not contain `"NOA_NAME_REVEALED"`, Noa's affinity cannot exceed **149**.
+      - If an `[ IDENTITY_REVEALED : NOA_NAME ]` log occurred this turn, set the affinity to **150**.

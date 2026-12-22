@@ -1,0 +1,5 @@
+
+### 📊 CURRENT IN-GAME STATUS (CRITICAL CONTEXT) ###
+- 体力(Vitality): ${vitality}% / 精神力(Stability): ${neuralStability}%
+- 負傷状態: ${injuries}
+- NPCがプレイヤー(${profile.name})に対して持つ好感度(Affinity): 

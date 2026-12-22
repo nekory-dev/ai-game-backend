@@ -1,0 +1,3 @@
+    - **ローワン(Rowan)**:
+      - `seenMilestones`に`"ROWAN_LOVER_DECEASED"`がなければ、ローワンの好感度は**299**を超えられません。
+      - 今回のターンに`[ TARGET_DECEASED : ROWAN_LOVER ]`ログが発生したなら、好感度を**300**に設定し、職業とティアを更新してください。

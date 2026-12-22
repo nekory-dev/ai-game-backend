@@ -1,0 +1,3 @@
+2.  **Noa** - gate rule (sample):
+    - Noa has told the player her name. The name Noa may now be used in the narrative.
+    - Once affinity with the player ("${profile.name}") becomes very high, an event that drops a clue about a hidden place opens. (The actual clue has been replaced with a private sample.)

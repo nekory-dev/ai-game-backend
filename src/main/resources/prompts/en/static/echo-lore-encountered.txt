@@ -1,0 +1,2 @@
+
+- **[ Encounter state (sample) ]**: The player has met Echo. The hidden facts are still undisclosed; if affinity is 600 or higher and a decisive event occurs, they may be revealed together with the `[ LOG : ECHO_REVELATION ]` log.

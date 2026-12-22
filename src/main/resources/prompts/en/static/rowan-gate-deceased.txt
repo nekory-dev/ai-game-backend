@@ -1,0 +1,2 @@
+1.  **Rowan** - gate rule (sample):
+    - The event `[ TARGET_DECEASED : ROWAN_LOVER ]` has already occurred. The 299 cap on Rowan's affinity has been lifted.

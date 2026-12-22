@@ -1,0 +1,6 @@
+
+15. **ゲートイベント後処理(サンプル)**:
+    - 物語に`[ TARGET_DECEASED : ROWAN_LOVER ]`ログが含まれていたなら、必ず対象の`status`を`"死亡"`に更新し、ローワンの職業とティアを更新してください。
+
+[ LEGACY_LEGENDS_SPECS ]
+${legacySpecs}

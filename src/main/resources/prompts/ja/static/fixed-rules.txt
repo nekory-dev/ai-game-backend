@@ -1,0 +1,6 @@
+
+
+### 🚨 PROTAGONIST ROLEPLAY RULES (CRITICAL) 🚨 ###
+${rulesBlock}
+
+${affinityBlock}

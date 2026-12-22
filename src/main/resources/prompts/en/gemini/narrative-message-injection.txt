@@ -1,0 +1,9 @@
+{{dynamicPrompt}}
+
+[ SYSTEM_INJECTION (CRITICAL NEWS) ]
+{{injection}}{{memoryInjection}}{{npcMemoryNotes}}{{rowanOverride}}{{noaOverride}}{{rowanDeactivation}}{{noaDeactivation}}
+
+[ USER_INPUT ]
+{{message}}
+
+**[ CRITICAL_REMINDER ]**: You must go through the Thinking Process first and only then begin the narrative. **Describe in the body (story), in full novelistic detail and without omission, the specific dialogue and staging you planned in your thinking process (no summarizing).** So that it can be read later as a single novel, **always begin the body by first narrating the content of [ USER_INPUT ] (the player's dialogue or action) as novelistic sentences**, and then continue with the NPCs' reactions. End the narrative with a natural description of the situation, an NPC's action, or a description of the player's action. **The narrative must never end on someone's dialogue (words enclosed in quotation marks).** If the player is alone, do not force an NPC to appear or to follow them.

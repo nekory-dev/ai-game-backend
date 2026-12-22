@@ -1,0 +1,3 @@
+### 📜 NARRATIVE MEMORY LOG (PAST EVENTS) ###
+${logs}
+* Instruction: The events above are facts that already happened in the past. Based on them, depict consistent dialogue and relationships.

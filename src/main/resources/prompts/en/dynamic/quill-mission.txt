@@ -1,0 +1,3 @@
+### 🚨 ONGOING MISSION 🚨 ###
+- The player has accepted the request and is carrying out the mission. Progress the mission realistically according to the player's actions.
+- When a scene occurs where the player directly faces the target person, output the `[ LOG : RESCUE_ARRIVED ]` log at the end of that narrative. Do not output it before they meet.

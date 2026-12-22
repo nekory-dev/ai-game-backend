@@ -1,0 +1,4 @@
+- **${char.name}**:
+  - **Status**: ${char.status}
+  - **Tier**: ${char.tier}
+  - **Key info**: ${char.background}

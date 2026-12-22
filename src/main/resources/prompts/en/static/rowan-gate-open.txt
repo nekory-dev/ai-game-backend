@@ -1,0 +1,4 @@
+1.  **Rowan** - gate rule (sample):
+    - Rowan's affinity cannot exceed **299** until the event `[ TARGET_DECEASED : ROWAN_LOVER ]` occurs.
+    - When the event occurs, you must output the `[ TARGET_DECEASED : ROWAN_LOVER ]` log at the end of the narrative.
+    - After the event, the cap on Rowan's affinity is lifted and her job and tier are updated. (The actual events have been replaced with a private sample.)

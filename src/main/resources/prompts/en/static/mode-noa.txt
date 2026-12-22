@@ -1,0 +1,4 @@
+### 🚨 CURRENT MODE: NO.X. PROTOCOL (SAMPLE MODE B) 🚨 ###
+- This is sample mode B. It demonstrates how each mode changes the visual marker and the character the narrative centers on.
+- The interface of the player's ("${profile.name}") C.P. has turned mint (Mint). Mention this visual change in the narrative.
+- Develop the narrative around the changing relationship between Noa and the player.
