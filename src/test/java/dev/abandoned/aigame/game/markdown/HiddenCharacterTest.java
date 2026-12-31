@@ -19,7 +19,7 @@ import tools.jackson.databind.node.ObjectNode;
 class HiddenCharacterTest {
     private static final JsonMapper MAPPER = JsonMapper.builder().build();
     private static final ClasspathGameData DATA = new ClasspathGameData();
-    private static final Pattern QUILL = Pattern.compile("Quill|クイル|Quill|R2-M", Pattern.CASE_INSENSITIVE);
+    private static final Pattern QUILL = Pattern.compile("Quill|クイル", Pattern.CASE_INSENSITIVE);
 
     /** [1] Quill 파일 칸: 19세, 티어 1, 외부 인물 형식의 필수 칸 */
     @Test
