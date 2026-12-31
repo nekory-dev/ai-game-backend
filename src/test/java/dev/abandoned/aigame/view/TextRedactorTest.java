@@ -19,13 +19,13 @@ class TextRedactorTest {
     /** [4] TextRedactor.redact 호출 단축 */
     private static String redact(String text, GateState s) { return TextRedactor.redact(text, s); }
 
-    /** [5] 실명 표기(Noa, Noa, R.I.A.)는 {{NOA_NAME}} 토큰으로 바꾸고 한국어 조사는 그대로 유지, 코드명 N0-A 는 항상 공개 */
+    /** [5] 실명 표기(Noa, Noa, N.O.A.)는 {{NOA_NAME}} 토큰으로 바꾸고 한국어 조사는 그대로 유지, 코드명 N0-A 는 항상 공개 */
     @Test
     void namesBecomeATokenAndKoreanParticlesStayAttached() {
         assertThat(redact("Noa는 조용히 웃었다. Noa의 손이 떨렸다.", locked()))
                 .isEqualTo("{{NOA_NAME}}는 조용히 웃었다. {{NOA_NAME}}의 손이 떨렸다.");
         assertThat(redact("Noa, NOA, N0-A and noa", locked())).isEqualTo("{{NOA_NAME}}, {{NOA_NAME}}, N0-A and {{NOA_NAME}}");
-        assertThat(redact("R.I.A. 프로토콜", locked())).isEqualTo("{{NOA_NAME}} 프로토콜");
+        assertThat(redact("N.O.A. 프로토콜", locked())).isEqualTo("{{NOA_NAME}} 프로토콜");
     }
 
     /** [5-1] 코드명은 본문에 그대로 보이고, 같은 줄의 실명만 가려진다. Rowan 이스터에그 중에는 코드명도 가린다 */

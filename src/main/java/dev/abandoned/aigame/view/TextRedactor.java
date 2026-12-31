@@ -19,12 +19,12 @@ public final class TextRedactor {
     public static final String NOA_STATS_TOKEN = "{{NOA_STATS}}";
 
     // 다른 단어 안은 제외: "마리아", "Maria" 는 Noa가 아니며, 토큰 자체의 "NOA" 도 다시 매칭되면 안 됨.
-    // 코드명(N0-A, R-1A, R1A)은 항상 공개이므로 가림 대상이 아니다: 본문에서 코드명은 그대로 보이고 실명만 가린다.
+    // 코드명(N0-A)은 항상 공개이므로 가림 대상이 아니다: 본문에서 코드명은 그대로 보이고 실명만 가린다.
     private static final Pattern NOA_NAME = Pattern.compile(
-            "(?:(?<![가-힣A-Za-z{])(?:Noa|R\\.I\\.A\\.?|Noa|NOA|noa)(?![A-Za-z_])|" + CharacterNames.JA_NOA + ")");
+            "(?:(?<![가-힣A-Za-z{])(?:Noa|N\\.O\\.A\\.?|Noa|NOA|noa)(?![A-Za-z_])|" + CharacterNames.JA_NOA + ")");
     /** Noa에 관한 줄인지 판정할 때는 코드명도 포함 (티어 가림, 인물 목록 줄 판별에 사용) */
     private static final Pattern NOA = Pattern.compile(
-            "(?:(?<![가-힣A-Za-z{])(?:Noa|R\\.I\\.A\\.?|N0-A|R-1A|R1A|Noa|NOA|noa)(?![A-Za-z_])|" + CharacterNames.JA_NOA + ")");
+            "(?:(?<![가-힣A-Za-z{])(?:Noa|N\\.O\\.A\\.?|N0-A|Noa|NOA|noa)(?![A-Za-z_])|" + CharacterNames.JA_NOA + ")");
     private static final Pattern TIER = Pattern.compile("(?<![\\d.])70(?![\\d%]|\\.\\d)");
     /** 상태 블록 인물 목록의 한 줄: "- 이름 / 나이 / 성별 / 티어 / 특기". */
     private static final Pattern REGISTRY_LINE = Pattern.compile("^(\\s*-\\s*)([^/\\n]+?)(\\s*/\\s*)([^/\\n]*)(\\s*/\\s*)([^/\\n]*)(\\s*/\\s*)([^/\\n]*)(\\s*/\\s*)([^/\\n]*)$");
